@@ -1,0 +1,1001 @@
+Transaction_ID,Trainer_Class,Pokemon_Species,Pokemon_Type,Service_Type,Region,Payment_Method,HP_Restored,Service_Fee,Item_Count,Arrival_Date,Checkout_Date
+TXN-2000,Bug Catcher,Venusaur,Grass,Berry Blending,Alola,Poke-Dollars,112,1893.49,9,2023-09-02,2023-09-03
+TXN-2001,Lass,Pikachu,Electric,Item Purchase,Galar,LP,445,2637.19,3,2023-04-30,2023-04-30
+TXN-2002,Poke Fan,Greninja,Water,Move Relearn,Sinnoh,Gym Badge Credit,358,3200.42,13,2023-02-12,2023-02-13
+TXN-2003,Ace Trainer,Gardevoir,Psychic,Status Cure,Alola,Gym Badge Credit,280,2068.77,1,2023-05-26,2023-05-26
+TXN-2004,Ace Trainer,Gardevoir,Psychic,Full Heal,Hoenn,Poke-Dollars,116,2555.12,1,2023-11-03,2023-11-03
+TXN-2005,Veteran,Gengar,Ghost,Berry Blending,Hoenn,LP,81,2661.93,0,2023-10-06,2023-10-06
+TXN-2006,Lass,Venusaur,Grass,Item Purchase,Alola,Gym Badge Credit,198,1353.58,12,2023-07-29,2023-07-30
+TXN-2007,Hiker,Blastoise,Water,Berry Blending,Alola,LP,30,881.74,3,2023-05-12,2023-05-13
+TXN-2008,Poke Fan,Metagross,Steel,Status Cure,Kanto,Gym Badge Credit,112,757.41,9,2023-04-07,2023-04-07
+TXN-2009,Lass,Charizard,Fire,Status Cure,Sinnoh,Gym Badge Credit,131,917.48,8,2023-01-03,2023-01-03
+TXN-2010,Bug Catcher,Pikachu,Electric,Full Heal,Galar,Poke-Dollars,476,997.82,13,2023-12-30,2023-12-31
+TXN-2011,Dragon Tamer,Blastoise,Water,Item Purchase,Alola,Gym Badge Credit,224,764.94,10,2023-01-04,2023-01-05
+TXN-2012,Lass,Garchomp,Dragon,Berry Blending,Alola,Poke-Dollars,340,3079.86,6,2023-10-23,2023-10-23
+TXN-2013,Poke Fan,Gardevoir,Psychic,Status Cure,Kanto,Gym Badge Credit,468,2661.65,14,2023-09-25,2023-09-26
+TXN-2014,Lass,Pikachu,Electric,Item Purchase,Sinnoh,Poke-Dollars,97,211.79,11,2023-03-02,2023-03-03
+TXN-2015,Lass,Garchomp,Dragon,Status Cure,Sinnoh,Gym Badge Credit,382,976.92,9,2023-09-24,2023-09-25
+TXN-2016,Veteran,Metagross,Steel,Full Heal,Unova,Poke-Dollars,109,126.54,6,2023-01-04,2023-01-05
+TXN-2017,Hiker,Gardevoir,Psychic,Full Heal,Johto,Poke-Dollars,369,1768.67,12,2023-07-12,2023-07-12
+TXN-2018,Poke Fan,Mimikyu,Ghost,PC Deposit,Johto,Gym Badge Credit,161,1692.93,14,2023-12-02,2023-12-03
+TXN-2019,Ace Trainer,Greninja,Water,Move Relearn,Hoenn,Poke-Dollars,140,2918.23,6,2023-04-16,2023-04-17
+TXN-2020,Youngster,Pikachu,Electric,Item Purchase,Kalos,LP,159,1111.83,14,2023-12-19,2023-12-19
+TXN-2021,Hiker,Lucario,Fighting,PC Deposit,Kalos,LP,318,2866.53,7,2023-06-11,2023-06-11
+TXN-2022,Hiker,Metagross,Steel,Full Heal,Sinnoh,LP,267,3389.51,0,2023-07-29,2023-07-30
+TXN-2023,Dragon Tamer,Dragonite,Dragon,Item Purchase,Galar,Poke-Dollars,353,355.01,9,2023-07-05,2023-07-06
+TXN-2024,Youngster,Greninja,Water,TM Machine Use,Johto,Gym Badge Credit,423,2781.77,12,2023-02-24,2023-02-25
+TXN-2025,Hiker,Gengar,Ghost,Status Cure,Unova,LP,303,2085.35,9,2023-03-21,2023-03-22
+TXN-2026,Bug Catcher,Garchomp,Dragon,Full Heal,Galar,LP,395,1706.16,7,2023-08-07,2023-08-07
+TXN-2027,Ace Trainer,Dragonite,Dragon,Berry Blending,Kalos,Gym Badge Credit,201,1500.85,3,2023-11-30,2023-11-30
+TXN-2028,Hiker,Venusaur,Grass,Status Cure,Alola,Poke-Dollars,453,2757.11,3,2023-10-27,2023-10-27
+TXN-2029,Ace Trainer,Blastoise,Water,PC Deposit,Alola,Poke-Dollars,286,2255.8,3,2023-05-10,2023-05-11
+TXN-2030,Veteran,Tyranitar,Rock,Item Purchase,Johto,Gym Badge Credit,170,2827.4,5,2023-05-14,2023-05-15
+TXN-2031,Lass,Venusaur,Grass,PC Deposit,Kalos,Gym Badge Credit,469,3165.87,6,2023-10-02,2023-10-03
+TXN-2032,Poke Fan,Snorlax,Normal,PC Deposit,Kalos,Gym Badge Credit,323,2179.56,5,2023-08-05,2023-08-06
+TXN-2033,Veteran,Snorlax,Normal,Item Purchase,Galar,Poke-Dollars,31,3432.6,0,2023-10-17,2023-10-17
+TXN-2034,Ace Trainer,Greninja,Water,Status Cure,Hoenn,LP,262,2147.9,11,2023-07-07,2023-07-07
+TXN-2035,Hiker,Charizard,Fire,TM Machine Use,Unova,LP,245,2246.42,7,2023-11-10,2023-11-11
+TXN-2036,Youngster,Mimikyu,Ghost,Move Relearn,Johto,Gym Badge Credit,354,1964.11,12,2023-05-22,2023-05-22
+TXN-2037,Ace Trainer,Venusaur,Grass,Move Relearn,Hoenn,Poke-Dollars,58,363.96,9,2023-12-15,2023-12-16
+TXN-2038,Hiker,Tyranitar,Rock,Move Relearn,Kalos,Gym Badge Credit,484,2556.07,14,2023-07-23,2023-07-24
+TXN-2039,Rival,Blastoise,Water,Item Purchase,Johto,Gym Badge Credit,68,1938.69,10,2023-04-15,2023-04-15
+TXN-2040,Dragon Tamer,Sylveon,Fairy,Full Heal,Sinnoh,LP,179,1605.64,12,2023-07-31,2023-08-01
+TXN-2041,Bug Catcher,Snorlax,Normal,TM Machine Use,Unova,Gym Badge Credit,485,3191.13,6,2023-10-10,2023-10-11
+TXN-2042,Bug Catcher,Garchomp,Dragon,Full Heal,Johto,Gym Badge Credit,197,1077.96,5,2023-10-13,2023-10-13
+TXN-2043,Hex Maniac,Blastoise,Water,Item Purchase,Hoenn,Gym Badge Credit,473,1856.43,5,2023-09-05,2023-09-06
+TXN-2044,Hex Maniac,Charizard,Fire,Berry Blending,Kalos,Poke-Dollars,280,2456.86,4,2023-04-02,2023-04-03
+TXN-2045,Veteran,Gardevoir,Psychic,Status Cure,Hoenn,LP,199,2797.83,5,2023-07-09,2023-07-09
+TXN-2046,Dragon Tamer,Sylveon,Fairy,Berry Blending,Alola,Poke-Dollars,455,1634.75,11,2023-10-14,2023-10-15
+TXN-2047,Poke Fan,Blastoise,Water,Item Purchase,Alola,Gym Badge Credit,184,2955.22,8,2023-10-12,2023-10-12
+TXN-2048,Bug Catcher,Gardevoir,Psychic,Item Purchase,Hoenn,Gym Badge Credit,455,2702.77,9,2023-09-05,2023-09-06
+TXN-2049,Hex Maniac,Venusaur,Grass,TM Machine Use,Alola,Gym Badge Credit,60,278.51,8,2023-05-10,2023-05-10
+TXN-2050,Dragon Tamer,Tyranitar,Rock,Full Heal,Alola,Poke-Dollars,373,208.22,14,2023-06-07,2023-06-07
+TXN-2051,Lass,Greninja,Water,Status Cure,Hoenn,LP,64,2191.78,9,2023-10-23,2023-10-23
+TXN-2052,Poke Fan,Mimikyu,Ghost,PC Deposit,Galar,Poke-Dollars,253,1248.58,7,2023-06-26,2023-06-27
+TXN-2053,Ace Trainer,Snorlax,Normal,TM Machine Use,Hoenn,Poke-Dollars,329,771.5,9,2023-12-28,2023-12-28
+TXN-2054,Dragon Tamer,Lucario,Fighting,Status Cure,Hoenn,LP,140,2049.79,8,2023-07-23,2023-07-23
+TXN-2055,Youngster,Snorlax,Normal,Full Heal,Galar,Poke-Dollars,494,1228.39,12,2023-03-12,2023-03-12
+TXN-2056,Hex Maniac,Snorlax,Normal,TM Machine Use,Unova,Gym Badge Credit,316,1903.56,9,2023-12-04,2023-12-04
+TXN-2057,Ace Trainer,Garchomp,Dragon,PC Deposit,Hoenn,Poke-Dollars,144,1637.41,7,2023-03-02,2023-03-02
+TXN-2058,Ace Trainer,Greninja,Water,TM Machine Use,Hoenn,LP,30,2067.44,7,2023-04-28,2023-04-29
+TXN-2059,Hex Maniac,Blastoise,Water,PC Deposit,Kalos,Gym Badge Credit,338,1431.04,0,2023-08-17,2023-08-18
+TXN-2060,Rival,Lucario,Fighting,Status Cure,Galar,Poke-Dollars,176,2456.95,9,2023-12-25,2023-12-26
+TXN-2061,Rival,Gardevoir,Psychic,Item Purchase,Kanto,LP,283,671.23,10,2023-03-24,2023-03-25
+TXN-2062,Bug Catcher,Lucario,Fighting,TM Machine Use,Kalos,Gym Badge Credit,397,2452.93,4,2023-02-21,2023-02-22
+TXN-2063,Hex Maniac,Mimikyu,Ghost,Move Relearn,Kanto,LP,98,1470.23,3,2023-04-20,2023-04-21
+TXN-2064,Hex Maniac,Tyranitar,Rock,Full Heal,Galar,LP,325,3066.4,1,2023-09-18,2023-09-19
+TXN-2065,Bug Catcher,Greninja,Water,Full Heal,Hoenn,Poke-Dollars,23,1827.56,7,2023-07-25,2023-07-25
+TXN-2066,Bug Catcher,Gardevoir,Psychic,Move Relearn,Sinnoh,Poke-Dollars,251,3407.23,2,2023-06-23,2023-06-24
+TXN-2067,Veteran,Dragonite,Dragon,Berry Blending,Alola,Gym Badge Credit,274,2126.68,3,2023-10-09,2023-10-09
+TXN-2068,Poke Fan,Charizard,Fire,Berry Blending,Galar,LP,355,822.28,11,2023-11-11,2023-11-11
+TXN-2069,Hiker,Gardevoir,Psychic,Full Heal,Alola,Poke-Dollars,62,2885.18,6,2023-12-23,2023-12-24
+TXN-2070,Bug Catcher,Charizard,Fire,Move Relearn,Galar,Gym Badge Credit,395,1240.54,9,2023-12-17,2023-12-17
+TXN-2071,Hiker,Dragonite,Dragon,Move Relearn,Alola,LP,349,1249.29,8,2023-12-28,2023-12-28
+TXN-2072,Youngster,Tyranitar,Rock,PC Deposit,Galar,LP,101,159.73,1,2023-01-27,2023-01-27
+TXN-2073,Poke Fan,Greninja,Water,Item Purchase,Galar,Poke-Dollars,376,1943.07,2,2023-03-24,2023-03-24
+TXN-2074,Poke Fan,Blastoise,Water,Berry Blending,Hoenn,Poke-Dollars,453,1893.76,3,2023-07-19,2023-07-20
+TXN-2075,Dragon Tamer,Garchomp,Dragon,Berry Blending,Johto,Poke-Dollars,464,1278.17,9,2023-11-22,2023-11-23
+TXN-2076,Veteran,Dragonite,Dragon,PC Deposit,Kanto,Gym Badge Credit,437,3135.05,0,2023-01-03,2023-01-04
+TXN-2077,Rival,Garchomp,Dragon,Status Cure,Sinnoh,Poke-Dollars,273,494.18,6,2023-02-16,2023-02-17
+TXN-2078,Poke Fan,Corviknight,Steel,TM Machine Use,Unova,Poke-Dollars,440,1188.84,1,2023-03-16,2023-03-17
+TXN-2079,Dragon Tamer,Tyranitar,Rock,Berry Blending,Kanto,Gym Badge Credit,44,1159.46,4,2023-08-30,2023-08-31
+TXN-2080,Youngster,Mimikyu,Ghost,PC Deposit,Unova,Gym Badge Credit,215,368.4,14,2023-11-04,2023-11-05
+TXN-2081,Hex Maniac,Gengar,Ghost,Move Relearn,Sinnoh,LP,90,1709.95,0,2023-08-11,2023-08-12
+TXN-2082,Dragon Tamer,Greninja,Water,Status Cure,Unova,Poke-Dollars,429,2422.86,2,2023-02-15,2023-02-16
+TXN-2083,Poke Fan,Gengar,Ghost,TM Machine Use,Hoenn,Poke-Dollars,59,1815.22,11,2023-02-02,2023-02-03
+TXN-2084,Rival,Gardevoir,Psychic,Full Heal,Galar,Gym Badge Credit,369,591.57,1,2023-05-15,2023-05-15
+TXN-2085,Bug Catcher,Greninja,Water,Move Relearn,Galar,Poke-Dollars,397,1351.64,0,2023-04-24,2023-04-25
+TXN-2086,Bug Catcher,Metagross,Steel,Status Cure,Johto,Gym Badge Credit,11,58.95,6,2023-07-09,2023-07-09
+TXN-2087,Dragon Tamer,Tyranitar,Rock,Item Purchase,Johto,Gym Badge Credit,399,3045.64,4,2023-02-10,2023-02-10
+TXN-2088,Lass,Snorlax,Normal,PC Deposit,Unova,Poke-Dollars,63,341.58,0,2023-11-08,2023-11-08
+TXN-2089,Rival,Gardevoir,Psychic,Item Purchase,Kalos,LP,115,2110.61,5,2023-01-20,2023-01-20
+TXN-2090,Hex Maniac,Gengar,Ghost,Move Relearn,Kanto,Gym Badge Credit,269,3452.59,4,2023-07-16,2023-07-17
+TXN-2091,Lass,Corviknight,Steel,Item Purchase,Galar,Poke-Dollars,319,1901.24,14,2023-07-25,2023-07-25
+TXN-2092,Rival,Blastoise,Water,Status Cure,Sinnoh,LP,486,3237.94,2,2023-11-11,2023-11-12
+TXN-2093,Veteran,Charizard,Fire,Full Heal,Alola,LP,200,864.6,11,2023-12-02,2023-12-03
+TXN-2094,Hex Maniac,Venusaur,Grass,Item Purchase,Johto,LP,411,2671.85,6,2023-09-24,2023-09-24
+TXN-2095,Rival,Gengar,Ghost,Move Relearn,Sinnoh,LP,227,1882.87,10,2023-05-27,2023-05-28
+TXN-2096,Rival,Lucario,Fighting,TM Machine Use,Unova,Poke-Dollars,53,2535.78,9,2023-12-31,2023-12-31
+TXN-2097,Bug Catcher,Metagross,Steel,Move Relearn,Kanto,Poke-Dollars,171,265.08,8,2023-11-02,2023-11-02
+TXN-2098,Veteran,Blastoise,Water,Berry Blending,Galar,Poke-Dollars,211,559.7,13,2023-01-30,2023-01-31
+TXN-2099,Rival,Tyranitar,Rock,Item Purchase,Unova,Poke-Dollars,455,509.25,12,2023-03-31,2023-04-01
+TXN-2100,Veteran,Tyranitar,Rock,TM Machine Use,Kalos,LP,493,2420.72,12,2023-11-24,2023-11-24
+TXN-2101,Youngster,Mimikyu,Ghost,Status Cure,Johto,LP,279,2963.32,8,2023-09-11,2023-09-12
+TXN-2102,Veteran,Greninja,Water,Status Cure,Galar,Gym Badge Credit,360,2636.18,13,2023-08-13,2023-08-14
+TXN-2103,Hiker,Pikachu,Electric,Berry Blending,Johto,LP,313,155.13,8,2023-01-06,2023-01-07
+TXN-2104,Hex Maniac,Venusaur,Grass,TM Machine Use,Sinnoh,LP,280,3041.89,1,2023-04-14,2023-04-14
+TXN-2105,Bug Catcher,Greninja,Water,Item Purchase,Sinnoh,Gym Badge Credit,465,1271.81,2,2023-12-03,2023-12-03
+TXN-2106,Bug Catcher,Dragonite,Dragon,PC Deposit,Kalos,Poke-Dollars,471,1420.22,6,2023-09-23,2023-09-24
+TXN-2107,Bug Catcher,Venusaur,Grass,TM Machine Use,Alola,Poke-Dollars,224,411.8,4,2023-05-27,2023-05-28
+TXN-2108,Bug Catcher,Sylveon,Fairy,PC Deposit,Hoenn,Poke-Dollars,261,2594.05,1,2023-04-10,2023-04-11
+TXN-2109,Rival,Metagross,Steel,Berry Blending,Hoenn,Poke-Dollars,199,678.88,2,2023-01-18,2023-01-19
+TXN-2110,Bug Catcher,Lucario,Fighting,Move Relearn,Sinnoh,Poke-Dollars,305,1995.68,9,2023-11-03,2023-11-04
+TXN-2111,Veteran,Mimikyu,Ghost,Full Heal,Sinnoh,Gym Badge Credit,222,2950.45,5,2023-09-19,2023-09-19
+TXN-2112,Hiker,Pikachu,Electric,PC Deposit,Kanto,Gym Badge Credit,217,357.75,12,2023-09-22,2023-09-23
+TXN-2113,Dragon Tamer,Greninja,Water,Item Purchase,Kalos,Poke-Dollars,246,1896.91,6,2023-12-24,2023-12-24
+TXN-2114,Ace Trainer,Lucario,Fighting,Full Heal,Unova,LP,347,854.6,8,2023-04-29,2023-04-30
+TXN-2115,Poke Fan,Venusaur,Grass,Status Cure,Hoenn,LP,376,1233.1,0,2023-11-11,2023-11-11
+TXN-2116,Dragon Tamer,Sylveon,Fairy,Status Cure,Kalos,LP,62,1685.2,10,2023-03-28,2023-03-29
+TXN-2117,Dragon Tamer,Garchomp,Dragon,PC Deposit,Unova,Gym Badge Credit,289,1275.11,6,2023-12-12,2023-12-12
+TXN-2118,Veteran,Gengar,Ghost,Move Relearn,Unova,LP,419,2288.44,7,2023-01-19,2023-01-20
+TXN-2119,Bug Catcher,Snorlax,Normal,Status Cure,Unova,Gym Badge Credit,226,1704.56,11,2023-07-04,2023-07-04
+TXN-2120,Rival,Lucario,Fighting,Full Heal,Johto,Poke-Dollars,261,2065.49,13,2023-05-03,2023-05-03
+TXN-2121,Veteran,Pikachu,Electric,Move Relearn,Hoenn,LP,197,2592.04,2,2023-12-02,2023-12-02
+TXN-2122,Rival,Dragonite,Dragon,PC Deposit,Alola,LP,389,1974.21,3,2023-01-01,2023-01-01
+TXN-2123,Ace Trainer,Corviknight,Steel,Status Cure,Kanto,Poke-Dollars,50,2073.55,9,2023-03-22,2023-03-22
+TXN-2124,Youngster,Pikachu,Electric,PC Deposit,Unova,Poke-Dollars,166,1997.38,5,2023-02-14,2023-02-14
+TXN-2125,Poke Fan,Venusaur,Grass,TM Machine Use,Hoenn,LP,24,1356.77,9,2023-05-22,2023-05-23
+TXN-2126,Youngster,Snorlax,Normal,Move Relearn,Hoenn,LP,310,1214.19,6,2023-07-24,2023-07-24
+TXN-2127,Veteran,Sylveon,Fairy,Move Relearn,Sinnoh,LP,74,3153.78,12,2023-06-30,2023-07-01
+TXN-2128,Bug Catcher,Gardevoir,Psychic,Move Relearn,Hoenn,LP,354,2146.07,13,2023-12-09,2023-12-10
+TXN-2129,Poke Fan,Charizard,Fire,Berry Blending,Kalos,LP,336,893.02,3,2023-07-22,2023-07-23
+TXN-2130,Dragon Tamer,Gardevoir,Psychic,Item Purchase,Sinnoh,Gym Badge Credit,18,1768.95,7,2023-07-27,2023-07-28
+TXN-2131,Lass,Blastoise,Water,Berry Blending,Alola,LP,353,1189.7,4,2023-10-28,2023-10-29
+TXN-2132,Hiker,Blastoise,Water,Full Heal,Galar,LP,138,3271.24,0,2023-04-13,2023-04-13
+TXN-2133,Hex Maniac,Corviknight,Steel,Move Relearn,Hoenn,Gym Badge Credit,145,75.99,3,2023-09-23,2023-09-23
+TXN-2134,Lass,Blastoise,Water,Item Purchase,Unova,Poke-Dollars,481,827.4,2,2023-01-08,2023-01-08
+TXN-2135,Bug Catcher,Gengar,Ghost,Move Relearn,Alola,Poke-Dollars,72,1310.48,8,2023-12-27,2023-12-28
+TXN-2136,Veteran,Gengar,Ghost,Item Purchase,Alola,Poke-Dollars,148,1732.94,7,2023-02-05,2023-02-05
+TXN-2137,Dragon Tamer,Corviknight,Steel,Status Cure,Galar,Gym Badge Credit,90,2985.32,0,2023-02-16,2023-02-16
+TXN-2138,Veteran,Lucario,Fighting,Full Heal,Johto,Gym Badge Credit,401,353.21,10,2023-10-09,2023-10-09
+TXN-2139,Bug Catcher,Greninja,Water,Item Purchase,Johto,Poke-Dollars,172,2830.23,5,2023-05-26,2023-05-26
+TXN-2140,Youngster,Metagross,Steel,Full Heal,Alola,Poke-Dollars,428,242.0,8,2023-10-14,2023-10-14
+TXN-2141,Poke Fan,Garchomp,Dragon,PC Deposit,Unova,Poke-Dollars,298,2955.98,6,2023-10-26,2023-10-27
+TXN-2142,Lass,Garchomp,Dragon,Move Relearn,Kalos,LP,388,228.14,3,2023-06-28,2023-06-28
+TXN-2143,Rival,Sylveon,Fairy,Status Cure,Galar,Gym Badge Credit,270,112.94,12,2023-06-27,2023-06-28
+TXN-2144,Dragon Tamer,Tyranitar,Rock,PC Deposit,Galar,LP,499,2454.52,0,2023-05-22,2023-05-23
+TXN-2145,Poke Fan,Snorlax,Normal,Item Purchase,Kalos,Gym Badge Credit,240,3490.53,11,2023-04-26,2023-04-27
+TXN-2146,Poke Fan,Mimikyu,Ghost,Berry Blending,Kanto,Gym Badge Credit,50,3143.31,1,2023-11-07,2023-11-08
+TXN-2147,Dragon Tamer,Mimikyu,Ghost,Item Purchase,Johto,LP,37,2037.19,11,2023-04-10,2023-04-11
+TXN-2148,Ace Trainer,Venusaur,Grass,TM Machine Use,Galar,Poke-Dollars,144,3215.01,4,2023-08-21,2023-08-21
+TXN-2149,Poke Fan,Gardevoir,Psychic,Move Relearn,Kalos,Gym Badge Credit,210,68.29,11,2023-07-26,2023-07-26
+TXN-2150,Youngster,Gardevoir,Psychic,Item Purchase,Johto,LP,337,3413.98,10,2023-10-22,2023-10-22
+TXN-2151,Ace Trainer,Blastoise,Water,Full Heal,Alola,LP,277,1743.08,4,2023-01-03,2023-01-04
+TXN-2152,Hiker,Dragonite,Dragon,Item Purchase,Sinnoh,Gym Badge Credit,427,2543.99,7,2023-05-14,2023-05-14
+TXN-2153,Youngster,Pikachu,Electric,Move Relearn,Alola,Poke-Dollars,42,2881.97,5,2023-03-31,2023-03-31
+TXN-2154,Youngster,Gardevoir,Psychic,Move Relearn,Sinnoh,Gym Badge Credit,57,2528.68,7,2023-07-28,2023-07-29
+TXN-2155,Veteran,Gardevoir,Psychic,Berry Blending,Galar,Gym Badge Credit,416,1895.88,1,2023-09-17,2023-09-18
+TXN-2156,Veteran,Pikachu,Electric,Status Cure,Unova,Poke-Dollars,71,1694.34,2,2023-02-24,2023-02-25
+TXN-2157,Ace Trainer,Blastoise,Water,Status Cure,Kalos,LP,225,2943.11,5,2023-10-14,2023-10-15
+TXN-2158,Hiker,Charizard,Fire,Status Cure,Unova,LP,302,757.52,11,2023-02-07,2023-02-07
+TXN-2159,Hiker,Gardevoir,Psychic,PC Deposit,Kalos,Poke-Dollars,108,3389.58,12,2023-09-15,2023-09-16
+TXN-2160,Poke Fan,Blastoise,Water,Status Cure,Hoenn,LP,181,2502.79,9,2023-05-31,2023-06-01
+TXN-2161,Rival,Charizard,Fire,PC Deposit,Galar,LP,369,738.3,2,2023-06-24,2023-06-24
+TXN-2162,Bug Catcher,Dragonite,Dragon,Item Purchase,Kalos,Poke-Dollars,223,2590.05,5,2023-03-01,2023-03-01
+TXN-2163,Hiker,Blastoise,Water,Berry Blending,Kanto,Poke-Dollars,484,1877.95,5,2023-09-20,2023-09-21
+TXN-2164,Ace Trainer,Gardevoir,Psychic,Move Relearn,Kanto,LP,44,2489.94,1,2023-05-12,2023-05-12
+TXN-2165,Bug Catcher,Greninja,Water,PC Deposit,Johto,Gym Badge Credit,458,2698.84,6,2023-10-03,2023-10-04
+TXN-2166,Dragon Tamer,Corviknight,Steel,Item Purchase,Galar,LP,236,351.15,11,2023-10-22,2023-10-23
+TXN-2167,Lass,Garchomp,Dragon,Berry Blending,Kanto,Poke-Dollars,110,1796.06,1,2023-05-09,2023-05-09
+TXN-2168,Rival,Gengar,Ghost,PC Deposit,Johto,Gym Badge Credit,440,3265.45,5,2023-12-22,2023-12-22
+TXN-2169,Rival,Corviknight,Steel,TM Machine Use,Hoenn,Gym Badge Credit,471,1156.22,0,2023-08-15,2023-08-16
+TXN-2170,Hex Maniac,Gardevoir,Psychic,Berry Blending,Galar,Gym Badge Credit,140,2098.9,2,2023-07-13,2023-07-14
+TXN-2171,Veteran,Corviknight,Steel,TM Machine Use,Galar,Gym Badge Credit,266,1323.85,1,2023-10-16,2023-10-17
+TXN-2172,Hiker,Metagross,Steel,Item Purchase,Kanto,Gym Badge Credit,14,1617.22,6,2023-09-05,2023-09-05
+TXN-2173,Veteran,Garchomp,Dragon,TM Machine Use,Alola,Gym Badge Credit,227,1942.68,13,2023-05-05,2023-05-06
+TXN-2174,Youngster,Venusaur,Grass,Status Cure,Sinnoh,Gym Badge Credit,264,1943.78,3,2023-06-23,2023-06-24
+TXN-2175,Veteran,Venusaur,Grass,TM Machine Use,Hoenn,Poke-Dollars,407,745.97,7,2023-08-23,2023-08-24
+TXN-2176,Poke Fan,Metagross,Steel,Status Cure,Unova,Gym Badge Credit,368,2411.77,5,2023-12-15,2023-12-16
+TXN-2177,Poke Fan,Snorlax,Normal,Item Purchase,Hoenn,LP,292,353.14,11,2023-08-24,2023-08-25
+TXN-2178,Bug Catcher,Metagross,Steel,TM Machine Use,Unova,Gym Badge Credit,402,528.95,9,2023-10-28,2023-10-28
+TXN-2179,Ace Trainer,Metagross,Steel,Berry Blending,Johto,Gym Badge Credit,216,59.35,3,2023-01-15,2023-01-16
+TXN-2180,Hiker,Mimikyu,Ghost,TM Machine Use,Kalos,Gym Badge Credit,24,452.6,4,2023-09-04,2023-09-05
+TXN-2181,Hiker,Charizard,Fire,TM Machine Use,Unova,Gym Badge Credit,355,1682.42,12,2023-03-01,2023-03-02
+TXN-2182,Poke Fan,Venusaur,Grass,Full Heal,Johto,Gym Badge Credit,51,2141.05,12,2023-05-13,2023-05-14
+TXN-2183,Ace Trainer,Charizard,Fire,Berry Blending,Kalos,Poke-Dollars,389,2790.3,14,2023-02-04,2023-02-04
+TXN-2184,Bug Catcher,Tyranitar,Rock,PC Deposit,Hoenn,LP,470,418.11,14,2023-07-15,2023-07-15
+TXN-2185,Youngster,Dragonite,Dragon,Berry Blending,Kanto,Gym Badge Credit,188,2985.01,8,2023-11-21,2023-11-21
+TXN-2186,Hex Maniac,Venusaur,Grass,Item Purchase,Alola,Gym Badge Credit,72,2623.61,6,2023-04-23,2023-04-24
+TXN-2187,Rival,Gardevoir,Psychic,Move Relearn,Unova,Poke-Dollars,361,1459.39,9,2023-12-13,2023-12-14
+TXN-2188,Hex Maniac,Garchomp,Dragon,Full Heal,Sinnoh,LP,240,3268.64,13,2023-12-26,2023-12-26
+TXN-2189,Poke Fan,Garchomp,Dragon,Berry Blending,Alola,LP,250,3468.71,13,2023-04-28,2023-04-28
+TXN-2190,Hex Maniac,Mimikyu,Ghost,Full Heal,Johto,Gym Badge Credit,61,757.26,8,2023-06-11,2023-06-11
+TXN-2191,Rival,Gengar,Ghost,Full Heal,Johto,Gym Badge Credit,105,1358.34,6,2023-07-31,2023-08-01
+TXN-2192,Youngster,Metagross,Steel,TM Machine Use,Kanto,Gym Badge Credit,397,3246.25,11,2023-06-30,2023-07-01
+TXN-2193,Lass,Lucario,Fighting,Berry Blending,Sinnoh,LP,231,2539.51,0,2023-09-22,2023-09-22
+TXN-2194,Dragon Tamer,Greninja,Water,Berry Blending,Galar,Poke-Dollars,494,215.93,11,2023-10-02,2023-10-02
+TXN-2195,Bug Catcher,Mimikyu,Ghost,Status Cure,Johto,Gym Badge Credit,416,2746.22,7,2023-01-05,2023-01-05
+TXN-2196,Veteran,Gardevoir,Psychic,Berry Blending,Hoenn,Gym Badge Credit,240,2906.4,3,2023-12-25,2023-12-26
+TXN-2197,Rival,Blastoise,Water,Berry Blending,Sinnoh,Poke-Dollars,246,2639.23,2,2023-05-15,2023-05-16
+TXN-2198,Bug Catcher,Mimikyu,Ghost,Status Cure,Galar,Poke-Dollars,152,2808.4,13,2023-05-08,2023-05-09
+TXN-2199,Youngster,Venusaur,Grass,Status Cure,Kanto,Gym Badge Credit,180,2896.71,12,2023-05-28,2023-05-28
+TXN-2200,Poke Fan,Charizard,Fire,Move Relearn,Kanto,Poke-Dollars,38,693.1,6,2023-02-17,2023-02-17
+TXN-2201,Hex Maniac,Pikachu,Electric,TM Machine Use,Kalos,Gym Badge Credit,45,863.14,11,2023-07-24,2023-07-25
+TXN-2202,Dragon Tamer,Blastoise,Water,Berry Blending,Johto,LP,22,2236.47,2,2023-12-11,2023-12-11
+TXN-2203,Youngster,Gardevoir,Psychic,PC Deposit,Alola,LP,169,3182.14,7,2023-06-25,2023-06-26
+TXN-2204,Ace Trainer,Lucario,Fighting,Full Heal,Hoenn,Poke-Dollars,336,1140.88,5,2023-02-08,2023-02-08
+TXN-2205,Lass,Metagross,Steel,Item Purchase,Galar,Poke-Dollars,196,2079.66,4,2023-10-11,2023-10-11
+TXN-2206,Rival,Corviknight,Steel,Status Cure,Johto,LP,252,2406.29,3,2023-04-02,2023-04-02
+TXN-2207,Poke Fan,Corviknight,Steel,Item Purchase,Sinnoh,LP,95,1609.22,7,2023-09-01,2023-09-01
+TXN-2208,Ace Trainer,Garchomp,Dragon,Berry Blending,Alola,Poke-Dollars,293,2512.55,7,2023-06-10,2023-06-11
+TXN-2209,Ace Trainer,Tyranitar,Rock,PC Deposit,Johto,LP,75,3153.85,11,2023-07-01,2023-07-01
+TXN-2210,Lass,Charizard,Fire,Full Heal,Johto,LP,179,2203.15,0,2023-04-22,2023-04-23
+TXN-2211,Youngster,Lucario,Fighting,Berry Blending,Johto,Poke-Dollars,54,1912.24,8,2023-10-21,2023-10-22
+TXN-2212,Lass,Tyranitar,Rock,PC Deposit,Kalos,Gym Badge Credit,71,1563.67,13,2023-05-18,2023-05-19
+TXN-2213,Hiker,Pikachu,Electric,TM Machine Use,Kalos,Poke-Dollars,450,2042.33,4,2023-04-04,2023-04-04
+TXN-2214,Youngster,Tyranitar,Rock,Full Heal,Unova,Gym Badge Credit,143,1276.0,3,2023-12-16,2023-12-17
+TXN-2215,Youngster,Greninja,Water,PC Deposit,Hoenn,Gym Badge Credit,293,1400.61,5,2023-04-08,2023-04-09
+TXN-2216,Veteran,Mimikyu,Ghost,Status Cure,Alola,LP,37,1884.91,5,2023-09-13,2023-09-14
+TXN-2217,Bug Catcher,Sylveon,Fairy,Berry Blending,Hoenn,LP,117,279.84,1,2023-04-13,2023-04-13
+TXN-2218,Ace Trainer,Metagross,Steel,PC Deposit,Hoenn,Poke-Dollars,53,840.14,7,2023-05-01,2023-05-01
+TXN-2219,Hex Maniac,Corviknight,Steel,PC Deposit,Johto,Poke-Dollars,349,1922.83,6,2023-05-04,2023-05-05
+TXN-2220,Rival,Gengar,Ghost,Berry Blending,Kanto,LP,295,1538.77,0,2023-05-16,2023-05-16
+TXN-2221,Hiker,Garchomp,Dragon,Full Heal,Hoenn,LP,455,1198.21,4,2023-04-16,2023-04-17
+TXN-2222,Hiker,Sylveon,Fairy,Berry Blending,Galar,Gym Badge Credit,340,2570.39,11,2023-04-28,2023-04-29
+TXN-2223,Rival,Garchomp,Dragon,PC Deposit,Kalos,LP,137,2443.33,5,2023-04-14,2023-04-14
+TXN-2224,Dragon Tamer,Charizard,Fire,Item Purchase,Sinnoh,Poke-Dollars,357,625.22,3,2023-05-08,2023-05-09
+TXN-2225,Lass,Charizard,Fire,TM Machine Use,Hoenn,LP,482,3081.27,1,2023-11-13,2023-11-13
+TXN-2226,Dragon Tamer,Dragonite,Dragon,Move Relearn,Alola,LP,240,1759.21,12,2023-07-02,2023-07-02
+TXN-2227,Dragon Tamer,Charizard,Fire,Item Purchase,Galar,LP,199,2608.04,13,2023-03-21,2023-03-22
+TXN-2228,Veteran,Charizard,Fire,Full Heal,Sinnoh,Poke-Dollars,234,2027.37,3,2023-02-24,2023-02-24
+TXN-2229,Bug Catcher,Corviknight,Steel,PC Deposit,Johto,LP,394,3492.04,0,2023-03-03,2023-03-03
+TXN-2230,Rival,Lucario,Fighting,Move Relearn,Johto,Gym Badge Credit,386,2645.79,6,2023-02-10,2023-02-11
+TXN-2231,Ace Trainer,Charizard,Fire,TM Machine Use,Hoenn,Gym Badge Credit,292,2489.08,1,2023-12-13,2023-12-14
+TXN-2232,Rival,Blastoise,Water,Full Heal,Johto,Poke-Dollars,455,2736.07,12,2023-12-06,2023-12-06
+TXN-2233,Ace Trainer,Lucario,Fighting,Item Purchase,Alola,Poke-Dollars,130,543.79,1,2023-09-10,2023-09-10
+TXN-2234,Hex Maniac,Blastoise,Water,Status Cure,Kalos,LP,125,755.68,8,2023-11-11,2023-11-12
+TXN-2235,Bug Catcher,Blastoise,Water,Berry Blending,Alola,LP,470,2513.52,4,2023-01-04,2023-01-04
+TXN-2236,Veteran,Gardevoir,Psychic,Full Heal,Kalos,Poke-Dollars,242,1754.24,1,2023-10-05,2023-10-05
+TXN-2237,Poke Fan,Tyranitar,Rock,Full Heal,Hoenn,Gym Badge Credit,268,2653.49,10,2023-01-22,2023-01-22
+TXN-2238,Rival,Venusaur,Grass,PC Deposit,Sinnoh,Gym Badge Credit,368,405.06,8,2023-09-04,2023-09-04
+TXN-2239,Poke Fan,Gardevoir,Psychic,Move Relearn,Unova,Poke-Dollars,207,1900.86,8,2023-07-10,2023-07-10
+TXN-2240,Rival,Charizard,Fire,Item Purchase,Johto,Poke-Dollars,465,1356.93,0,2023-11-14,2023-11-14
+TXN-2241,Rival,Blastoise,Water,Full Heal,Sinnoh,Gym Badge Credit,420,1626.65,10,2023-06-11,2023-06-11
+TXN-2242,Youngster,Metagross,Steel,Berry Blending,Unova,Gym Badge Credit,146,2133.65,2,2023-09-10,2023-09-11
+TXN-2243,Bug Catcher,Dragonite,Dragon,Full Heal,Kanto,Gym Badge Credit,327,1782.89,3,2023-10-22,2023-10-23
+TXN-2244,Rival,Greninja,Water,Full Heal,Unova,LP,174,1912.52,13,2023-05-21,2023-05-22
+TXN-2245,Ace Trainer,Garchomp,Dragon,PC Deposit,Sinnoh,Gym Badge Credit,234,1727.93,6,2023-09-09,2023-09-10
+TXN-2246,Veteran,Dragonite,Dragon,Full Heal,Sinnoh,Gym Badge Credit,316,1460.9,9,2023-04-04,2023-04-05
+TXN-2247,Hiker,Gardevoir,Psychic,Move Relearn,Alola,Poke-Dollars,243,2712.99,3,2023-09-19,2023-09-19
+TXN-2248,Poke Fan,Greninja,Water,PC Deposit,Unova,Gym Badge Credit,181,92.1,1,2023-05-24,2023-05-24
+TXN-2249,Hex Maniac,Tyranitar,Rock,Status Cure,Kanto,Gym Badge Credit,161,2114.63,6,2023-07-23,2023-07-23
+TXN-2250,Veteran,Gengar,Ghost,TM Machine Use,Sinnoh,LP,472,2001.0,5,2023-04-24,2023-04-24
+TXN-2251,Bug Catcher,Sylveon,Fairy,Status Cure,Galar,LP,324,2520.82,2,2023-10-23,2023-10-24
+TXN-2252,Rival,Mimikyu,Ghost,TM Machine Use,Alola,LP,383,2116.65,5,2023-03-07,2023-03-07
+TXN-2253,Bug Catcher,Dragonite,Dragon,Item Purchase,Johto,Poke-Dollars,169,2902.46,10,2023-01-28,2023-01-28
+TXN-2254,Lass,Blastoise,Water,Item Purchase,Sinnoh,Poke-Dollars,105,3358.81,14,2023-09-27,2023-09-28
+TXN-2255,Rival,Pikachu,Electric,Item Purchase,Galar,LP,481,1231.71,5,2023-08-05,2023-08-05
+TXN-2256,Poke Fan,Mimikyu,Ghost,PC Deposit,Johto,LP,242,834.36,11,2023-09-02,2023-09-02
+TXN-2257,Rival,Venusaur,Grass,Move Relearn,Kanto,Gym Badge Credit,189,1511.41,4,2023-10-04,2023-10-05
+TXN-2258,Dragon Tamer,Blastoise,Water,PC Deposit,Kalos,Gym Badge Credit,122,1043.36,3,2023-01-17,2023-01-17
+TXN-2259,Bug Catcher,Garchomp,Dragon,PC Deposit,Kalos,Gym Badge Credit,327,2171.58,9,2023-09-15,2023-09-15
+TXN-2260,Rival,Greninja,Water,TM Machine Use,Hoenn,LP,451,3195.89,11,2023-06-27,2023-06-27
+TXN-2261,Youngster,Gengar,Ghost,PC Deposit,Alola,Gym Badge Credit,61,529.95,14,2023-07-21,2023-07-21
+TXN-2262,Veteran,Snorlax,Normal,PC Deposit,Alola,Gym Badge Credit,277,397.74,0,2023-12-18,2023-12-18
+TXN-2263,Lass,Blastoise,Water,Full Heal,Kalos,LP,304,933.25,9,2023-03-31,2023-04-01
+TXN-2264,Veteran,Gardevoir,Psychic,Item Purchase,Hoenn,Gym Badge Credit,395,2555.03,5,2023-08-23,2023-08-24
+TXN-2265,Hiker,Snorlax,Normal,Item Purchase,Galar,LP,396,2095.72,1,2023-03-03,2023-03-04
+TXN-2266,Bug Catcher,Sylveon,Fairy,TM Machine Use,Johto,Poke-Dollars,122,402.63,12,2023-12-24,2023-12-25
+TXN-2267,Dragon Tamer,Lucario,Fighting,Berry Blending,Kanto,Poke-Dollars,110,3219.69,2,2023-09-23,2023-09-24
+TXN-2268,Bug Catcher,Mimikyu,Ghost,Status Cure,Johto,Gym Badge Credit,122,2775.79,13,2023-08-24,2023-08-25
+TXN-2269,Dragon Tamer,Sylveon,Fairy,Item Purchase,Kanto,Poke-Dollars,449,129.43,7,2023-06-11,2023-06-11
+TXN-2270,Dragon Tamer,Pikachu,Electric,TM Machine Use,Unova,Poke-Dollars,90,2297.22,9,2023-12-19,2023-12-20
+TXN-2271,Lass,Sylveon,Fairy,Move Relearn,Sinnoh,LP,196,2710.8,13,2023-01-05,2023-01-06
+TXN-2272,Veteran,Venusaur,Grass,Full Heal,Kanto,LP,122,1341.8,13,2023-01-07,2023-01-07
+TXN-2273,Veteran,Gengar,Ghost,Status Cure,Kanto,Gym Badge Credit,11,287.78,5,2023-12-12,2023-12-12
+TXN-2274,Hiker,Greninja,Water,Berry Blending,Alola,LP,139,316.76,2,2023-04-18,2023-04-19
+TXN-2275,Lass,Venusaur,Grass,PC Deposit,Unova,Gym Badge Credit,229,409.65,6,2023-07-14,2023-07-14
+TXN-2276,Bug Catcher,Venusaur,Grass,Berry Blending,Alola,Gym Badge Credit,63,2949.52,3,2023-10-25,2023-10-26
+TXN-2277,Hiker,Gengar,Ghost,Status Cure,Alola,LP,352,3191.87,13,2023-02-21,2023-02-21
+TXN-2278,Youngster,Greninja,Water,Item Purchase,Alola,Gym Badge Credit,494,473.7,8,2023-06-16,2023-06-17
+TXN-2279,Lass,Sylveon,Fairy,Status Cure,Johto,Poke-Dollars,233,863.88,14,2023-07-05,2023-07-05
+TXN-2280,Hiker,Garchomp,Dragon,TM Machine Use,Hoenn,Poke-Dollars,234,621.05,4,2023-11-10,2023-11-10
+TXN-2281,Poke Fan,Dragonite,Dragon,Full Heal,Unova,Poke-Dollars,394,692.81,2,2023-05-13,2023-05-14
+TXN-2282,Hiker,Garchomp,Dragon,TM Machine Use,Johto,LP,412,2939.34,1,2023-04-06,2023-04-07
+TXN-2283,Bug Catcher,Greninja,Water,Full Heal,Unova,Poke-Dollars,135,1195.91,10,2023-10-08,2023-10-09
+TXN-2284,Hiker,Corviknight,Steel,Move Relearn,Johto,Gym Badge Credit,139,1124.48,1,2023-05-15,2023-05-16
+TXN-2285,Hex Maniac,Greninja,Water,PC Deposit,Sinnoh,Gym Badge Credit,62,834.51,2,2023-05-02,2023-05-03
+TXN-2286,Hex Maniac,Charizard,Fire,Item Purchase,Hoenn,Gym Badge Credit,181,2147.24,1,2023-05-18,2023-05-18
+TXN-2287,Poke Fan,Blastoise,Water,Item Purchase,Kalos,LP,227,1358.6,13,2023-08-30,2023-08-31
+TXN-2288,Poke Fan,Metagross,Steel,Berry Blending,Alola,Poke-Dollars,169,2617.66,3,2023-11-10,2023-11-11
+TXN-2289,Hex Maniac,Greninja,Water,PC Deposit,Johto,LP,207,759.25,1,2023-06-25,2023-06-25
+TXN-2290,Poke Fan,Charizard,Fire,Berry Blending,Unova,Gym Badge Credit,425,2767.88,9,2023-07-07,2023-07-07
+TXN-2291,Poke Fan,Pikachu,Electric,PC Deposit,Alola,Poke-Dollars,256,2132.84,8,2023-04-05,2023-04-06
+TXN-2292,Veteran,Dragonite,Dragon,TM Machine Use,Sinnoh,Poke-Dollars,333,444.22,1,2023-09-13,2023-09-13
+TXN-2293,Veteran,Gengar,Ghost,Status Cure,Kanto,Poke-Dollars,448,1480.04,8,2023-08-06,2023-08-06
+TXN-2294,Hiker,Greninja,Water,Status Cure,Sinnoh,LP,212,3029.14,12,2023-04-18,2023-04-19
+TXN-2295,Hex Maniac,Lucario,Fighting,PC Deposit,Johto,Poke-Dollars,193,3234.21,5,2023-08-03,2023-08-03
+TXN-2296,Bug Catcher,Mimikyu,Ghost,Move Relearn,Alola,LP,132,1656.67,0,2023-12-25,2023-12-25
+TXN-2297,Hex Maniac,Metagross,Steel,Status Cure,Johto,Poke-Dollars,410,1708.89,3,2023-07-10,2023-07-11
+TXN-2298,Hex Maniac,Pikachu,Electric,Move Relearn,Galar,Gym Badge Credit,264,3218.67,14,2023-07-06,2023-07-07
+TXN-2299,Youngster,Venusaur,Grass,Status Cure,Kanto,LP,303,2075.39,13,2023-07-25,2023-07-25
+TXN-2300,Youngster,Blastoise,Water,Item Purchase,Unova,Poke-Dollars,289,163.32,0,2023-05-24,2023-05-24
+TXN-2301,Poke Fan,Gengar,Ghost,TM Machine Use,Hoenn,LP,334,3198.99,13,2023-08-19,2023-08-20
+TXN-2302,Ace Trainer,Charizard,Fire,Full Heal,Johto,Poke-Dollars,381,906.38,5,2023-04-03,2023-04-03
+TXN-2303,Veteran,Snorlax,Normal,Full Heal,Kanto,Gym Badge Credit,107,2042.83,13,2023-10-20,2023-10-20
+TXN-2304,Dragon Tamer,Gengar,Ghost,TM Machine Use,Hoenn,Gym Badge Credit,207,621.02,12,2023-03-09,2023-03-09
+TXN-2305,Bug Catcher,Metagross,Steel,Item Purchase,Kanto,Gym Badge Credit,479,166.88,3,2023-10-22,2023-10-23
+TXN-2306,Youngster,Gengar,Ghost,PC Deposit,Hoenn,Poke-Dollars,404,1124.58,2,2023-12-18,2023-12-18
+TXN-2307,Hex Maniac,Charizard,Fire,Berry Blending,Galar,LP,249,2742.71,2,2023-04-28,2023-04-28
+TXN-2308,Hex Maniac,Sylveon,Fairy,TM Machine Use,Kalos,LP,153,1007.68,8,2023-02-21,2023-02-22
+TXN-2309,Ace Trainer,Snorlax,Normal,Full Heal,Unova,Gym Badge Credit,106,809.34,5,2023-05-19,2023-05-19
+TXN-2310,Ace Trainer,Charizard,Fire,Status Cure,Hoenn,Gym Badge Credit,210,783.75,8,2023-05-01,2023-05-01
+TXN-2311,Veteran,Snorlax,Normal,Status Cure,Kalos,Gym Badge Credit,133,1827.35,12,2023-10-12,2023-10-13
+TXN-2312,Youngster,Garchomp,Dragon,Full Heal,Hoenn,Poke-Dollars,196,3415.62,4,2023-08-10,2023-08-11
+TXN-2313,Bug Catcher,Gardevoir,Psychic,Full Heal,Unova,LP,335,1633.51,1,2023-07-15,2023-07-16
+TXN-2314,Bug Catcher,Venusaur,Grass,Berry Blending,Johto,Poke-Dollars,473,1972.7,7,2023-04-11,2023-04-12
+TXN-2315,Poke Fan,Snorlax,Normal,Full Heal,Kanto,Gym Badge Credit,358,3019.18,4,2023-03-16,2023-03-16
+TXN-2316,Poke Fan,Metagross,Steel,PC Deposit,Kalos,Gym Badge Credit,268,1895.99,1,2023-03-18,2023-03-18
+TXN-2317,Dragon Tamer,Gengar,Ghost,Berry Blending,Alola,Poke-Dollars,157,686.4,3,2023-08-31,2023-09-01
+TXN-2318,Rival,Gardevoir,Psychic,Item Purchase,Unova,Gym Badge Credit,261,1083.61,8,2023-01-05,2023-01-06
+TXN-2319,Hex Maniac,Lucario,Fighting,Item Purchase,Johto,LP,452,1119.28,14,2023-04-01,2023-04-01
+TXN-2320,Poke Fan,Lucario,Fighting,TM Machine Use,Unova,Gym Badge Credit,429,1420.75,3,2023-08-04,2023-08-05
+TXN-2321,Dragon Tamer,Metagross,Steel,Full Heal,Johto,LP,412,1522.42,12,2023-09-13,2023-09-13
+TXN-2322,Ace Trainer,Pikachu,Electric,Status Cure,Galar,Gym Badge Credit,355,2809.25,11,2023-03-10,2023-03-11
+TXN-2323,Hex Maniac,Lucario,Fighting,Item Purchase,Galar,Poke-Dollars,460,1255.39,11,2023-11-19,2023-11-19
+TXN-2324,Poke Fan,Dragonite,Dragon,Full Heal,Kalos,Gym Badge Credit,156,1665.4,11,2023-09-22,2023-09-23
+TXN-2325,Lass,Metagross,Steel,PC Deposit,Kanto,Gym Badge Credit,157,2206.17,12,2023-10-01,2023-10-02
+TXN-2326,Veteran,Gardevoir,Psychic,PC Deposit,Galar,Poke-Dollars,361,1353.15,14,2023-06-11,2023-06-11
+TXN-2327,Poke Fan,Greninja,Water,Status Cure,Hoenn,Gym Badge Credit,208,2936.15,13,2023-09-07,2023-09-08
+TXN-2328,Hex Maniac,Lucario,Fighting,Berry Blending,Kalos,Poke-Dollars,317,2076.71,3,2023-06-03,2023-06-03
+TXN-2329,Dragon Tamer,Venusaur,Grass,Status Cure,Hoenn,Poke-Dollars,498,1064.45,1,2023-05-09,2023-05-09
+TXN-2330,Hiker,Tyranitar,Rock,TM Machine Use,Unova,LP,426,2513.5,12,2023-10-15,2023-10-15
+TXN-2331,Ace Trainer,Charizard,Fire,TM Machine Use,Johto,Gym Badge Credit,433,1870.38,11,2023-10-18,2023-10-18
+TXN-2332,Hex Maniac,Corviknight,Steel,TM Machine Use,Johto,Gym Badge Credit,137,1893.87,14,2023-01-25,2023-01-25
+TXN-2333,Bug Catcher,Gardevoir,Psychic,Full Heal,Sinnoh,Gym Badge Credit,48,1709.75,5,2023-07-23,2023-07-24
+TXN-2334,Veteran,Garchomp,Dragon,Status Cure,Kanto,LP,347,1764.69,12,2023-02-20,2023-02-21
+TXN-2335,Bug Catcher,Mimikyu,Ghost,Berry Blending,Kanto,Gym Badge Credit,369,2690.48,10,2023-12-20,2023-12-20
+TXN-2336,Dragon Tamer,Snorlax,Normal,Move Relearn,Kanto,LP,138,405.29,13,2023-03-25,2023-03-26
+TXN-2337,Hiker,Sylveon,Fairy,Status Cure,Sinnoh,LP,276,1203.55,1,2023-01-31,2023-01-31
+TXN-2338,Ace Trainer,Gardevoir,Psychic,TM Machine Use,Kanto,Gym Badge Credit,485,310.49,11,2023-04-21,2023-04-22
+TXN-2339,Lass,Gardevoir,Psychic,Item Purchase,Galar,Gym Badge Credit,450,2648.7,6,2023-05-11,2023-05-12
+TXN-2340,Hex Maniac,Pikachu,Electric,Berry Blending,Kalos,Poke-Dollars,482,989.44,2,2023-09-01,2023-09-02
+TXN-2341,Hex Maniac,Garchomp,Dragon,Move Relearn,Alola,LP,443,3146.13,14,2023-11-19,2023-11-20
+TXN-2342,Dragon Tamer,Tyranitar,Rock,Berry Blending,Hoenn,LP,160,1866.7,2,2023-02-19,2023-02-19
+TXN-2343,Dragon Tamer,Dragonite,Dragon,Berry Blending,Hoenn,LP,424,2812.59,4,2023-08-19,2023-08-19
+TXN-2344,Poke Fan,Greninja,Water,TM Machine Use,Kanto,LP,487,3427.31,2,2023-06-21,2023-06-22
+TXN-2345,Hiker,Blastoise,Water,Item Purchase,Alola,LP,307,2947.27,1,2023-05-14,2023-05-15
+TXN-2346,Veteran,Greninja,Water,TM Machine Use,Sinnoh,Poke-Dollars,108,3041.13,9,2023-07-04,2023-07-04
+TXN-2347,Veteran,Snorlax,Normal,Move Relearn,Kalos,Poke-Dollars,272,1457.55,8,2023-07-04,2023-07-05
+TXN-2348,Youngster,Tyranitar,Rock,Status Cure,Sinnoh,LP,261,1953.44,1,2023-10-14,2023-10-14
+TXN-2349,Rival,Dragonite,Dragon,Move Relearn,Alola,Gym Badge Credit,153,925.92,13,2023-10-13,2023-10-13
+TXN-2350,Rival,Pikachu,Electric,Status Cure,Kalos,Gym Badge Credit,355,726.59,10,2023-05-12,2023-05-12
+TXN-2351,Veteran,Venusaur,Grass,Item Purchase,Unova,Gym Badge Credit,121,1794.0,1,2023-06-26,2023-06-27
+TXN-2352,Poke Fan,Greninja,Water,Berry Blending,Johto,Gym Badge Credit,69,2102.92,12,2023-01-11,2023-01-11
+TXN-2353,Ace Trainer,Lucario,Fighting,Status Cure,Kalos,LP,378,1220.49,14,2023-07-30,2023-07-31
+TXN-2354,Veteran,Greninja,Water,PC Deposit,Johto,Gym Badge Credit,11,2014.58,7,2023-03-04,2023-03-04
+TXN-2355,Bug Catcher,Charizard,Fire,Move Relearn,Kanto,Gym Badge Credit,394,3111.74,14,2023-06-29,2023-06-30
+TXN-2356,Veteran,Venusaur,Grass,Move Relearn,Hoenn,LP,313,1970.69,8,2023-12-14,2023-12-15
+TXN-2357,Bug Catcher,Metagross,Steel,Full Heal,Sinnoh,Gym Badge Credit,263,2536.81,6,2023-11-07,2023-11-08
+TXN-2358,Dragon Tamer,Snorlax,Normal,Berry Blending,Kanto,Gym Badge Credit,149,2828.34,2,2023-04-12,2023-04-12
+TXN-2359,Rival,Dragonite,Dragon,Berry Blending,Alola,Gym Badge Credit,462,3461.11,8,2023-10-23,2023-10-23
+TXN-2360,Youngster,Metagross,Steel,Item Purchase,Johto,Gym Badge Credit,46,2131.03,2,2023-10-22,2023-10-23
+TXN-2361,Youngster,Venusaur,Grass,Status Cure,Galar,Poke-Dollars,169,2833.63,4,2023-11-29,2023-11-30
+TXN-2362,Poke Fan,Tyranitar,Rock,Item Purchase,Unova,Poke-Dollars,18,3371.14,8,2023-11-29,2023-11-30
+TXN-2363,Hiker,Garchomp,Dragon,Item Purchase,Unova,Poke-Dollars,242,3308.21,11,2023-10-03,2023-10-03
+TXN-2364,Veteran,Greninja,Water,PC Deposit,Kalos,Gym Badge Credit,108,536.73,13,2023-03-31,2023-03-31
+TXN-2365,Bug Catcher,Charizard,Fire,Berry Blending,Johto,Gym Badge Credit,156,1452.05,13,2023-05-26,2023-05-26
+TXN-2366,Poke Fan,Metagross,Steel,PC Deposit,Galar,LP,313,1167.77,2,2023-07-01,2023-07-01
+TXN-2367,Hiker,Pikachu,Electric,Full Heal,Kanto,Gym Badge Credit,217,349.89,6,2023-06-16,2023-06-17
+TXN-2368,Veteran,Garchomp,Dragon,Move Relearn,Kalos,LP,140,2234.68,11,2023-12-11,2023-12-12
+TXN-2369,Youngster,Snorlax,Normal,Item Purchase,Sinnoh,Gym Badge Credit,413,2588.87,0,2023-09-19,2023-09-19
+TXN-2370,Rival,Metagross,Steel,Item Purchase,Unova,Poke-Dollars,161,2976.04,3,2023-09-07,2023-09-07
+TXN-2371,Hiker,Blastoise,Water,PC Deposit,Unova,Gym Badge Credit,63,473.58,3,2023-08-17,2023-08-18
+TXN-2372,Poke Fan,Dragonite,Dragon,TM Machine Use,Sinnoh,Gym Badge Credit,129,3073.73,6,2023-02-10,2023-02-10
+TXN-2373,Bug Catcher,Dragonite,Dragon,Berry Blending,Galar,Poke-Dollars,170,2268.09,7,2023-07-15,2023-07-15
+TXN-2374,Youngster,Venusaur,Grass,Move Relearn,Kalos,Gym Badge Credit,417,2478.61,0,2023-11-11,2023-11-11
+TXN-2375,Dragon Tamer,Sylveon,Fairy,Item Purchase,Galar,Gym Badge Credit,125,3191.65,4,2023-05-27,2023-05-27
+TXN-2376,Rival,Sylveon,Fairy,PC Deposit,Sinnoh,Gym Badge Credit,84,2205.43,6,2023-08-26,2023-08-26
+TXN-2377,Veteran,Metagross,Steel,PC Deposit,Sinnoh,Gym Badge Credit,122,1208.74,11,2023-11-20,2023-11-20
+TXN-2378,Hiker,Dragonite,Dragon,Status Cure,Hoenn,LP,465,2896.62,3,2023-03-16,2023-03-17
+TXN-2379,Dragon Tamer,Tyranitar,Rock,Move Relearn,Kanto,Gym Badge Credit,429,1302.55,12,2023-03-27,2023-03-27
+TXN-2380,Bug Catcher,Sylveon,Fairy,PC Deposit,Alola,Poke-Dollars,431,168.09,3,2023-11-24,2023-11-24
+TXN-2381,Rival,Gengar,Ghost,Status Cure,Kanto,LP,113,2915.76,3,2023-06-22,2023-06-23
+TXN-2382,Dragon Tamer,Garchomp,Dragon,TM Machine Use,Sinnoh,Gym Badge Credit,349,1240.91,11,2023-08-04,2023-08-05
+TXN-2383,Veteran,Metagross,Steel,Berry Blending,Kalos,LP,263,2719.73,5,2023-11-20,2023-11-21
+TXN-2384,Ace Trainer,Tyranitar,Rock,PC Deposit,Kanto,Gym Badge Credit,236,1301.51,6,2023-11-10,2023-11-10
+TXN-2385,Veteran,Lucario,Fighting,Status Cure,Kalos,Gym Badge Credit,121,3020.68,1,2023-10-20,2023-10-21
+TXN-2386,Youngster,Sylveon,Fairy,TM Machine Use,Kanto,Gym Badge Credit,482,807.31,14,2023-07-27,2023-07-27
+TXN-2387,Hiker,Tyranitar,Rock,Status Cure,Alola,Gym Badge Credit,108,3412.19,4,2023-02-06,2023-02-06
+TXN-2388,Lass,Pikachu,Electric,Move Relearn,Unova,LP,162,2740.17,3,2023-02-10,2023-02-10
+TXN-2389,Veteran,Sylveon,Fairy,TM Machine Use,Johto,Gym Badge Credit,358,444.12,14,2023-03-24,2023-03-25
+TXN-2390,Hex Maniac,Sylveon,Fairy,Item Purchase,Sinnoh,Gym Badge Credit,411,2001.93,13,2023-06-25,2023-06-26
+TXN-2391,Lass,Garchomp,Dragon,Status Cure,Sinnoh,Gym Badge Credit,393,3449.52,12,2023-04-27,2023-04-28
+TXN-2392,Lass,Metagross,Steel,TM Machine Use,Alola,LP,375,1675.18,2,2023-06-10,2023-06-11
+TXN-2393,Hiker,Dragonite,Dragon,PC Deposit,Galar,LP,347,678.27,6,2023-06-12,2023-06-13
+TXN-2394,Hiker,Mimikyu,Ghost,Full Heal,Kanto,Poke-Dollars,203,1722.49,10,2023-12-01,2023-12-01
+TXN-2395,Bug Catcher,Mimikyu,Ghost,Berry Blending,Hoenn,Gym Badge Credit,319,1817.98,11,2023-05-30,2023-05-30
+TXN-2396,Youngster,Mimikyu,Ghost,PC Deposit,Unova,Poke-Dollars,172,2608.82,5,2023-12-30,2023-12-30
+TXN-2397,Bug Catcher,Garchomp,Dragon,PC Deposit,Johto,Poke-Dollars,217,2461.02,13,2023-05-17,2023-05-17
+TXN-2398,Dragon Tamer,Corviknight,Steel,Berry Blending,Kanto,LP,454,1438.8,6,2023-11-06,2023-11-07
+TXN-2399,Dragon Tamer,Lucario,Fighting,Berry Blending,Sinnoh,Poke-Dollars,178,802.18,4,2023-11-27,2023-11-28
+TXN-2400,Dragon Tamer,Blastoise,Water,Status Cure,Alola,Poke-Dollars,493,2275.44,12,2023-07-22,2023-07-22
+TXN-2401,Ace Trainer,Sylveon,Fairy,PC Deposit,Kalos,Gym Badge Credit,170,1504.88,5,2023-05-19,2023-05-20
+TXN-2402,Veteran,Dragonite,Dragon,Status Cure,Galar,Poke-Dollars,77,506.35,4,2023-08-16,2023-08-17
+TXN-2403,Poke Fan,Blastoise,Water,Move Relearn,Johto,Poke-Dollars,298,3156.97,13,2023-07-05,2023-07-05
+TXN-2404,Hiker,Gardevoir,Psychic,Status Cure,Johto,LP,407,2434.72,6,2023-10-28,2023-10-28
+TXN-2405,Poke Fan,Sylveon,Fairy,Move Relearn,Hoenn,Poke-Dollars,286,2406.98,1,2023-09-24,2023-09-25
+TXN-2406,Rival,Gardevoir,Psychic,Item Purchase,Alola,LP,313,2887.91,13,2023-08-19,2023-08-20
+TXN-2407,Hiker,Garchomp,Dragon,Full Heal,Johto,Gym Badge Credit,413,1877.33,10,2023-07-31,2023-07-31
+TXN-2408,Hiker,Gengar,Ghost,PC Deposit,Kanto,LP,393,2861.94,4,2023-03-27,2023-03-27
+TXN-2409,Hiker,Pikachu,Electric,TM Machine Use,Alola,Poke-Dollars,401,1768.41,5,2023-04-05,2023-04-05
+TXN-2410,Poke Fan,Charizard,Fire,Move Relearn,Hoenn,Poke-Dollars,144,281.76,5,2023-01-12,2023-01-13
+TXN-2411,Hiker,Gardevoir,Psychic,Full Heal,Sinnoh,Gym Badge Credit,204,1448.11,14,2023-03-06,2023-03-06
+TXN-2412,Hex Maniac,Corviknight,Steel,Berry Blending,Unova,LP,410,1766.25,4,2023-05-01,2023-05-01
+TXN-2413,Ace Trainer,Blastoise,Water,Item Purchase,Unova,Poke-Dollars,137,2534.7,9,2023-12-05,2023-12-06
+TXN-2414,Rival,Mimikyu,Ghost,TM Machine Use,Kalos,Gym Badge Credit,42,417.7,6,2023-05-09,2023-05-10
+TXN-2415,Veteran,Metagross,Steel,Status Cure,Alola,Poke-Dollars,185,533.06,9,2023-12-25,2023-12-26
+TXN-2416,Lass,Garchomp,Dragon,Full Heal,Kalos,LP,469,959.71,7,2023-02-10,2023-02-11
+TXN-2417,Hex Maniac,Tyranitar,Rock,Move Relearn,Kalos,LP,452,969.42,6,2023-04-18,2023-04-19
+TXN-2418,Poke Fan,Corviknight,Steel,PC Deposit,Galar,Poke-Dollars,380,2576.04,4,2023-03-27,2023-03-27
+TXN-2419,Youngster,Tyranitar,Rock,Item Purchase,Unova,Gym Badge Credit,479,915.02,0,2023-07-23,2023-07-23
+TXN-2420,Hex Maniac,Gardevoir,Psychic,Berry Blending,Sinnoh,Gym Badge Credit,384,2234.19,12,2023-02-22,2023-02-23
+TXN-2421,Lass,Gengar,Ghost,Berry Blending,Johto,Gym Badge Credit,31,1755.24,4,2023-02-18,2023-02-19
+TXN-2422,Dragon Tamer,Pikachu,Electric,Full Heal,Sinnoh,Gym Badge Credit,247,2027.87,9,2023-02-02,2023-02-03
+TXN-2423,Lass,Venusaur,Grass,TM Machine Use,Hoenn,Poke-Dollars,167,2941.47,1,2023-08-31,2023-09-01
+TXN-2424,Youngster,Metagross,Steel,Full Heal,Johto,Gym Badge Credit,47,1445.12,12,2023-10-08,2023-10-09
+TXN-2425,Hex Maniac,Gardevoir,Psychic,Status Cure,Hoenn,Gym Badge Credit,239,2709.64,4,2023-01-28,2023-01-28
+TXN-2426,Lass,Lucario,Fighting,TM Machine Use,Johto,Gym Badge Credit,374,1506.02,4,2023-01-14,2023-01-14
+TXN-2427,Veteran,Mimikyu,Ghost,TM Machine Use,Hoenn,LP,60,1270.86,1,2023-07-23,2023-07-23
+TXN-2428,Poke Fan,Charizard,Fire,Berry Blending,Galar,Poke-Dollars,447,3357.26,4,2023-09-26,2023-09-26
+TXN-2429,Hex Maniac,Gardevoir,Psychic,Item Purchase,Galar,Gym Badge Credit,273,686.08,12,2023-02-12,2023-02-13
+TXN-2430,Hex Maniac,Venusaur,Grass,Item Purchase,Kalos,Gym Badge Credit,292,361.66,3,2023-02-23,2023-02-23
+TXN-2431,Youngster,Mimikyu,Ghost,Berry Blending,Alola,LP,36,2709.9,0,2023-05-15,2023-05-16
+TXN-2432,Rival,Gengar,Ghost,Status Cure,Johto,Gym Badge Credit,235,285.46,2,2023-11-13,2023-11-14
+TXN-2433,Dragon Tamer,Mimikyu,Ghost,PC Deposit,Kalos,Gym Badge Credit,286,2937.92,0,2023-03-21,2023-03-22
+TXN-2434,Dragon Tamer,Dragonite,Dragon,Status Cure,Sinnoh,Poke-Dollars,295,1558.32,11,2023-02-13,2023-02-13
+TXN-2435,Rival,Mimikyu,Ghost,TM Machine Use,Galar,LP,106,3208.52,10,2023-12-02,2023-12-03
+TXN-2436,Hiker,Metagross,Steel,Move Relearn,Unova,LP,293,2539.29,14,2023-07-19,2023-07-19
+TXN-2437,Lass,Mimikyu,Ghost,Move Relearn,Galar,LP,376,2155.9,4,2023-06-08,2023-06-08
+TXN-2438,Poke Fan,Lucario,Fighting,Full Heal,Unova,Gym Badge Credit,457,3325.11,3,2023-04-28,2023-04-29
+TXN-2439,Hiker,Corviknight,Steel,Status Cure,Johto,LP,490,1418.44,6,2023-05-07,2023-05-08
+TXN-2440,Youngster,Mimikyu,Ghost,Status Cure,Johto,Gym Badge Credit,462,3341.6,4,2023-05-26,2023-05-27
+TXN-2441,Ace Trainer,Greninja,Water,Item Purchase,Hoenn,Poke-Dollars,326,515.75,9,2023-08-15,2023-08-15
+TXN-2442,Hex Maniac,Gardevoir,Psychic,Full Heal,Unova,Poke-Dollars,313,1718.95,13,2023-11-17,2023-11-18
+TXN-2443,Veteran,Greninja,Water,Item Purchase,Kanto,Gym Badge Credit,156,981.19,3,2023-03-06,2023-03-06
+TXN-2444,Dragon Tamer,Corviknight,Steel,TM Machine Use,Sinnoh,LP,13,1912.46,1,2023-03-09,2023-03-10
+TXN-2445,Bug Catcher,Gardevoir,Psychic,PC Deposit,Kalos,Poke-Dollars,44,608.95,3,2023-09-27,2023-09-28
+TXN-2446,Dragon Tamer,Greninja,Water,Status Cure,Hoenn,Gym Badge Credit,201,2953.28,11,2023-03-29,2023-03-29
+TXN-2447,Bug Catcher,Mimikyu,Ghost,Item Purchase,Johto,LP,58,2970.11,1,2023-01-15,2023-01-15
+TXN-2448,Youngster,Blastoise,Water,Berry Blending,Sinnoh,Poke-Dollars,26,3345.57,7,2023-01-18,2023-01-18
+TXN-2449,Bug Catcher,Sylveon,Fairy,Item Purchase,Kalos,Gym Badge Credit,181,583.62,2,2023-12-06,2023-12-06
+TXN-2450,Hiker,Gardevoir,Psychic,Status Cure,Alola,Gym Badge Credit,229,2200.5,8,2023-07-02,2023-07-02
+TXN-2451,Youngster,Greninja,Water,PC Deposit,Kanto,Gym Badge Credit,167,1686.12,12,2023-06-16,2023-06-16
+TXN-2452,Hex Maniac,Dragonite,Dragon,Status Cure,Unova,Gym Badge Credit,486,1238.12,3,2023-09-01,2023-09-02
+TXN-2453,Dragon Tamer,Dragonite,Dragon,Berry Blending,Unova,LP,55,1262.81,12,2023-08-28,2023-08-29
+TXN-2454,Hiker,Blastoise,Water,Move Relearn,Hoenn,Gym Badge Credit,382,1474.14,5,2023-10-04,2023-10-04
+TXN-2455,Rival,Gengar,Ghost,TM Machine Use,Kanto,Gym Badge Credit,15,2481.99,9,2023-05-20,2023-05-21
+TXN-2456,Bug Catcher,Gengar,Ghost,Move Relearn,Alola,Gym Badge Credit,108,2114.09,4,2023-10-08,2023-10-08
+TXN-2457,Lass,Gardevoir,Psychic,PC Deposit,Galar,Gym Badge Credit,389,1635.9,9,2023-08-16,2023-08-17
+TXN-2458,Hex Maniac,Tyranitar,Rock,PC Deposit,Sinnoh,Poke-Dollars,242,311.97,12,2023-03-11,2023-03-12
+TXN-2459,Veteran,Gengar,Ghost,Berry Blending,Johto,Gym Badge Credit,46,318.29,0,2023-12-24,2023-12-24
+TXN-2460,Ace Trainer,Garchomp,Dragon,Item Purchase,Galar,Poke-Dollars,289,58.07,8,2023-10-04,2023-10-04
+TXN-2461,Rival,Blastoise,Water,Move Relearn,Johto,LP,358,3388.56,0,2023-04-01,2023-04-01
+TXN-2462,Ace Trainer,Metagross,Steel,Move Relearn,Hoenn,LP,311,68.13,7,2023-10-30,2023-10-31
+TXN-2463,Rival,Metagross,Steel,Move Relearn,Johto,Poke-Dollars,190,405.67,8,2023-11-02,2023-11-02
+TXN-2464,Dragon Tamer,Dragonite,Dragon,Move Relearn,Kanto,Gym Badge Credit,104,1135.36,8,2023-08-22,2023-08-23
+TXN-2465,Veteran,Mimikyu,Ghost,Berry Blending,Kanto,Poke-Dollars,108,2835.63,0,2023-11-20,2023-11-20
+TXN-2466,Lass,Metagross,Steel,PC Deposit,Sinnoh,Poke-Dollars,197,3369.24,1,2023-11-22,2023-11-23
+TXN-2467,Rival,Charizard,Fire,PC Deposit,Hoenn,Poke-Dollars,490,2775.55,11,2023-10-16,2023-10-17
+TXN-2468,Bug Catcher,Garchomp,Dragon,Full Heal,Sinnoh,Gym Badge Credit,125,2432.43,12,2023-08-11,2023-08-11
+TXN-2469,Veteran,Metagross,Steel,TM Machine Use,Alola,Gym Badge Credit,200,1848.49,0,2023-09-26,2023-09-27
+TXN-2470,Lass,Tyranitar,Rock,Item Purchase,Kalos,Poke-Dollars,262,349.13,9,2023-11-24,2023-11-25
+TXN-2471,Ace Trainer,Pikachu,Electric,PC Deposit,Johto,LP,478,3355.69,1,2023-11-24,2023-11-24
+TXN-2472,Veteran,Tyranitar,Rock,TM Machine Use,Unova,Poke-Dollars,425,2666.45,9,2023-10-01,2023-10-02
+TXN-2473,Bug Catcher,Corviknight,Steel,TM Machine Use,Johto,LP,480,2254.38,11,2023-06-08,2023-06-08
+TXN-2474,Veteran,Pikachu,Electric,Move Relearn,Kanto,LP,170,2668.67,7,2023-06-27,2023-06-27
+TXN-2475,Hiker,Snorlax,Normal,Status Cure,Johto,Gym Badge Credit,265,2548.16,4,2023-09-04,2023-09-04
+TXN-2476,Hiker,Sylveon,Fairy,Move Relearn,Sinnoh,LP,332,2248.45,11,2023-10-04,2023-10-04
+TXN-2477,Ace Trainer,Tyranitar,Rock,Move Relearn,Galar,Poke-Dollars,137,3432.99,10,2023-04-27,2023-04-28
+TXN-2478,Youngster,Metagross,Steel,PC Deposit,Hoenn,Poke-Dollars,27,3166.61,6,2023-02-15,2023-02-16
+TXN-2479,Hex Maniac,Gardevoir,Psychic,Full Heal,Johto,Gym Badge Credit,290,2280.99,1,2023-08-15,2023-08-16
+TXN-2480,Hiker,Corviknight,Steel,Berry Blending,Kalos,LP,499,2441.45,7,2023-06-07,2023-06-07
+TXN-2481,Hex Maniac,Gardevoir,Psychic,TM Machine Use,Johto,Poke-Dollars,232,228.01,10,2023-07-07,2023-07-08
+TXN-2482,Hex Maniac,Greninja,Water,Status Cure,Kanto,LP,63,2361.22,5,2023-07-31,2023-08-01
+TXN-2483,Poke Fan,Metagross,Steel,Item Purchase,Galar,LP,67,202.37,7,2023-05-14,2023-05-14
+TXN-2484,Ace Trainer,Corviknight,Steel,Status Cure,Kanto,Gym Badge Credit,332,2079.51,0,2023-03-21,2023-03-21
+TXN-2485,Bug Catcher,Pikachu,Electric,Full Heal,Hoenn,Poke-Dollars,369,3497.77,14,2023-06-05,2023-06-06
+TXN-2486,Ace Trainer,Tyranitar,Rock,Move Relearn,Alola,Poke-Dollars,183,1967.53,0,2023-01-06,2023-01-06
+TXN-2487,Youngster,Dragonite,Dragon,Berry Blending,Alola,Poke-Dollars,289,1682.57,11,2023-01-01,2023-01-01
+TXN-2488,Lass,Tyranitar,Rock,Berry Blending,Galar,LP,123,1129.35,6,2023-09-25,2023-09-25
+TXN-2489,Hiker,Lucario,Fighting,Berry Blending,Kanto,Gym Badge Credit,297,465.8,7,2023-03-11,2023-03-11
+TXN-2490,Dragon Tamer,Mimikyu,Ghost,Item Purchase,Alola,Poke-Dollars,440,2572.03,12,2023-06-26,2023-06-27
+TXN-2491,Poke Fan,Gengar,Ghost,PC Deposit,Alola,Gym Badge Credit,351,714.47,2,2023-05-27,2023-05-27
+TXN-2492,Dragon Tamer,Pikachu,Electric,Move Relearn,Hoenn,Gym Badge Credit,160,447.72,4,2023-08-29,2023-08-29
+TXN-2493,Rival,Tyranitar,Rock,Status Cure,Kalos,Gym Badge Credit,459,1505.08,11,2023-10-01,2023-10-01
+TXN-2494,Bug Catcher,Pikachu,Electric,Status Cure,Sinnoh,LP,136,2793.93,0,2023-01-05,2023-01-05
+TXN-2495,Youngster,Blastoise,Water,Move Relearn,Hoenn,LP,164,2620.47,6,2023-12-19,2023-12-19
+TXN-2496,Lass,Metagross,Steel,Status Cure,Unova,Gym Badge Credit,499,239.35,4,2023-09-09,2023-09-09
+TXN-2497,Youngster,Gengar,Ghost,PC Deposit,Unova,Gym Badge Credit,395,1620.25,7,2023-09-02,2023-09-02
+TXN-2498,Bug Catcher,Mimikyu,Ghost,Berry Blending,Galar,LP,483,1852.4,12,2023-06-03,2023-06-03
+TXN-2499,Ace Trainer,Lucario,Fighting,TM Machine Use,Hoenn,Poke-Dollars,282,2273.69,7,2023-01-05,2023-01-06
+TXN-2500,Lass,Charizard,Fire,Status Cure,Kanto,Gym Badge Credit,113,2293.08,8,2023-08-09,2023-08-09
+TXN-2501,Rival,Greninja,Water,PC Deposit,Sinnoh,LP,426,1308.21,6,2023-05-30,2023-05-31
+TXN-2502,Poke Fan,Tyranitar,Rock,Berry Blending,Unova,Gym Badge Credit,402,1984.34,10,2023-11-02,2023-11-02
+TXN-2503,Hex Maniac,Dragonite,Dragon,Item Purchase,Galar,Poke-Dollars,308,1709.66,0,2023-04-29,2023-04-29
+TXN-2504,Bug Catcher,Garchomp,Dragon,Item Purchase,Alola,Poke-Dollars,255,3103.24,12,2023-01-04,2023-01-04
+TXN-2505,Bug Catcher,Mimikyu,Ghost,Move Relearn,Galar,Gym Badge Credit,185,1879.41,2,2023-10-08,2023-10-08
+TXN-2506,Hex Maniac,Dragonite,Dragon,Move Relearn,Kanto,Poke-Dollars,48,1571.56,7,2023-07-11,2023-07-12
+TXN-2507,Poke Fan,Dragonite,Dragon,TM Machine Use,Johto,Gym Badge Credit,486,1445.47,2,2023-04-07,2023-04-07
+TXN-2508,Dragon Tamer,Tyranitar,Rock,TM Machine Use,Unova,Poke-Dollars,179,2024.88,7,2023-07-30,2023-07-30
+TXN-2509,Ace Trainer,Greninja,Water,PC Deposit,Alola,LP,256,2823.72,0,2023-10-15,2023-10-16
+TXN-2510,Dragon Tamer,Metagross,Steel,Item Purchase,Hoenn,Gym Badge Credit,35,1907.49,4,2023-08-12,2023-08-13
+TXN-2511,Poke Fan,Greninja,Water,Item Purchase,Alola,Gym Badge Credit,364,2332.71,3,2023-07-22,2023-07-22
+TXN-2512,Lass,Blastoise,Water,Item Purchase,Sinnoh,LP,315,2595.6,4,2023-05-08,2023-05-09
+TXN-2513,Hiker,Corviknight,Steel,PC Deposit,Sinnoh,Poke-Dollars,418,1844.58,7,2023-03-25,2023-03-26
+TXN-2514,Youngster,Pikachu,Electric,PC Deposit,Kanto,LP,417,1522.52,9,2023-11-27,2023-11-28
+TXN-2515,Rival,Charizard,Fire,Status Cure,Alola,Poke-Dollars,22,3074.5,14,2023-07-19,2023-07-19
+TXN-2516,Ace Trainer,Snorlax,Normal,Item Purchase,Kalos,Poke-Dollars,325,1490.4,13,2023-07-13,2023-07-13
+TXN-2517,Poke Fan,Gardevoir,Psychic,TM Machine Use,Galar,Gym Badge Credit,400,1643.7,3,2023-04-23,2023-04-23
+TXN-2518,Veteran,Blastoise,Water,Move Relearn,Galar,LP,322,3466.68,10,2023-05-15,2023-05-16
+TXN-2519,Lass,Charizard,Fire,Status Cure,Kalos,LP,45,50.82,3,2023-02-10,2023-02-10
+TXN-2520,Poke Fan,Pikachu,Electric,Status Cure,Kalos,LP,182,689.88,14,2023-08-05,2023-08-06
+TXN-2521,Rival,Gardevoir,Psychic,Item Purchase,Alola,LP,29,1374.68,2,2023-11-17,2023-11-17
+TXN-2522,Hiker,Garchomp,Dragon,Berry Blending,Unova,Poke-Dollars,330,3267.44,6,2023-05-03,2023-05-03
+TXN-2523,Bug Catcher,Pikachu,Electric,PC Deposit,Hoenn,Gym Badge Credit,273,291.6,2,2023-09-22,2023-09-23
+TXN-2524,Dragon Tamer,Gengar,Ghost,Status Cure,Kanto,Gym Badge Credit,409,82.72,11,2023-11-10,2023-11-10
+TXN-2525,Veteran,Gardevoir,Psychic,Berry Blending,Kalos,LP,151,231.76,2,2023-12-22,2023-12-23
+TXN-2526,Bug Catcher,Gengar,Ghost,Item Purchase,Sinnoh,Gym Badge Credit,469,355.47,10,2023-12-17,2023-12-18
+TXN-2527,Dragon Tamer,Corviknight,Steel,Full Heal,Kanto,Gym Badge Credit,380,179.71,9,2023-05-20,2023-05-20
+TXN-2528,Dragon Tamer,Venusaur,Grass,Berry Blending,Unova,Poke-Dollars,480,1705.25,4,2023-05-26,2023-05-27
+TXN-2529,Dragon Tamer,Garchomp,Dragon,Full Heal,Kanto,Poke-Dollars,152,2053.61,4,2023-11-29,2023-11-29
+TXN-2530,Dragon Tamer,Mimikyu,Ghost,TM Machine Use,Galar,Gym Badge Credit,101,987.32,13,2023-09-30,2023-09-30
+TXN-2531,Dragon Tamer,Greninja,Water,TM Machine Use,Kalos,LP,363,1424.09,5,2023-05-18,2023-05-19
+TXN-2532,Ace Trainer,Snorlax,Normal,Full Heal,Sinnoh,LP,331,366.36,7,2023-07-31,2023-07-31
+TXN-2533,Rival,Lucario,Fighting,TM Machine Use,Hoenn,Poke-Dollars,297,1210.48,9,2023-04-07,2023-04-08
+TXN-2534,Hex Maniac,Venusaur,Grass,Item Purchase,Johto,Gym Badge Credit,224,1852.69,5,2023-02-05,2023-02-05
+TXN-2535,Ace Trainer,Lucario,Fighting,Full Heal,Sinnoh,Gym Badge Credit,456,2576.34,14,2023-04-04,2023-04-04
+TXN-2536,Rival,Sylveon,Fairy,TM Machine Use,Sinnoh,Gym Badge Credit,351,61.54,11,2023-03-11,2023-03-11
+TXN-2537,Veteran,Venusaur,Grass,Full Heal,Unova,Poke-Dollars,60,1662.22,0,2023-05-29,2023-05-29
+TXN-2538,Youngster,Pikachu,Electric,PC Deposit,Kanto,Poke-Dollars,162,1074.66,14,2023-02-26,2023-02-26
+TXN-2539,Ace Trainer,Sylveon,Fairy,Status Cure,Sinnoh,Gym Badge Credit,195,2992.24,7,2023-11-23,2023-11-24
+TXN-2540,Veteran,Tyranitar,Rock,TM Machine Use,Alola,LP,72,2518.66,7,2023-08-22,2023-08-23
+TXN-2541,Bug Catcher,Tyranitar,Rock,Item Purchase,Kalos,LP,199,2082.42,8,2023-11-13,2023-11-14
+TXN-2542,Veteran,Garchomp,Dragon,Status Cure,Hoenn,Poke-Dollars,134,1006.57,8,2023-08-20,2023-08-21
+TXN-2543,Lass,Blastoise,Water,Full Heal,Hoenn,LP,159,3190.67,1,2023-05-20,2023-05-21
+TXN-2544,Bug Catcher,Gardevoir,Psychic,Item Purchase,Sinnoh,LP,323,205.6,14,2023-12-25,2023-12-26
+TXN-2545,Poke Fan,Venusaur,Grass,Status Cure,Kalos,Gym Badge Credit,67,427.66,1,2023-11-15,2023-11-15
+TXN-2546,Veteran,Sylveon,Fairy,Full Heal,Kalos,Gym Badge Credit,351,1401.12,2,2023-09-09,2023-09-09
+TXN-2547,Hiker,Venusaur,Grass,Status Cure,Kanto,LP,314,479.31,0,2023-04-07,2023-04-08
+TXN-2548,Ace Trainer,Charizard,Fire,Berry Blending,Kalos,Poke-Dollars,189,3349.63,3,2023-06-14,2023-06-15
+TXN-2549,Veteran,Snorlax,Normal,PC Deposit,Hoenn,Gym Badge Credit,179,2803.06,13,2023-01-10,2023-01-10
+TXN-2550,Dragon Tamer,Metagross,Steel,Move Relearn,Sinnoh,LP,335,943.49,3,2023-03-19,2023-03-19
+TXN-2551,Veteran,Snorlax,Normal,Full Heal,Galar,Gym Badge Credit,280,2080.51,13,2023-01-26,2023-01-26
+TXN-2552,Hiker,Blastoise,Water,Berry Blending,Unova,Gym Badge Credit,63,3439.04,8,2023-10-01,2023-10-02
+TXN-2553,Hex Maniac,Dragonite,Dragon,Item Purchase,Hoenn,LP,453,3100.49,8,2023-01-12,2023-01-13
+TXN-2554,Hex Maniac,Pikachu,Electric,Item Purchase,Galar,LP,110,2122.75,8,2023-04-06,2023-04-07
+TXN-2555,Hiker,Metagross,Steel,Berry Blending,Kanto,Poke-Dollars,490,3167.85,9,2023-02-22,2023-02-22
+TXN-2556,Hiker,Corviknight,Steel,PC Deposit,Johto,LP,273,3462.69,6,2023-05-25,2023-05-25
+TXN-2557,Bug Catcher,Venusaur,Grass,Item Purchase,Kanto,Gym Badge Credit,62,2614.57,13,2023-05-18,2023-05-19
+TXN-2558,Hex Maniac,Metagross,Steel,PC Deposit,Sinnoh,Poke-Dollars,69,274.2,14,2023-03-06,2023-03-07
+TXN-2559,Ace Trainer,Snorlax,Normal,Full Heal,Sinnoh,LP,117,1435.45,1,2023-08-13,2023-08-13
+TXN-2560,Youngster,Mimikyu,Ghost,Full Heal,Kanto,Gym Badge Credit,14,2940.5,9,2023-01-05,2023-01-05
+TXN-2561,Lass,Gengar,Ghost,Berry Blending,Galar,Poke-Dollars,112,845.46,4,2023-04-30,2023-04-30
+TXN-2562,Ace Trainer,Metagross,Steel,Berry Blending,Kanto,Poke-Dollars,205,2915.72,3,2023-02-16,2023-02-16
+TXN-2563,Lass,Lucario,Fighting,PC Deposit,Kalos,Poke-Dollars,271,465.17,11,2023-03-19,2023-03-20
+TXN-2564,Ace Trainer,Greninja,Water,Full Heal,Sinnoh,Gym Badge Credit,374,211.96,10,2023-01-08,2023-01-08
+TXN-2565,Veteran,Corviknight,Steel,Full Heal,Hoenn,Gym Badge Credit,489,1375.11,7,2023-09-10,2023-09-10
+TXN-2566,Youngster,Mimikyu,Ghost,Berry Blending,Kalos,Poke-Dollars,381,176.73,1,2023-04-22,2023-04-22
+TXN-2567,Dragon Tamer,Metagross,Steel,Item Purchase,Hoenn,Gym Badge Credit,359,3352.58,5,2023-06-25,2023-06-26
+TXN-2568,Rival,Greninja,Water,Move Relearn,Kalos,Poke-Dollars,56,2900.41,12,2023-08-04,2023-08-05
+TXN-2569,Dragon Tamer,Dragonite,Dragon,Berry Blending,Kanto,Poke-Dollars,364,2812.66,4,2023-06-09,2023-06-09
+TXN-2570,Hex Maniac,Gardevoir,Psychic,Move Relearn,Kanto,Gym Badge Credit,320,2222.73,14,2023-09-13,2023-09-13
+TXN-2571,Youngster,Blastoise,Water,Full Heal,Hoenn,Gym Badge Credit,433,796.32,11,2023-07-10,2023-07-10
+TXN-2572,Ace Trainer,Greninja,Water,Berry Blending,Hoenn,Poke-Dollars,317,1838.0,1,2023-08-26,2023-08-27
+TXN-2573,Lass,Mimikyu,Ghost,TM Machine Use,Johto,Gym Badge Credit,153,2110.6,10,2023-12-23,2023-12-24
+TXN-2574,Youngster,Gardevoir,Psychic,Item Purchase,Kalos,LP,278,1861.36,9,2023-01-17,2023-01-18
+TXN-2575,Veteran,Mimikyu,Ghost,Item Purchase,Johto,Poke-Dollars,379,947.81,14,2023-06-19,2023-06-19
+TXN-2576,Ace Trainer,Tyranitar,Rock,PC Deposit,Kalos,Poke-Dollars,133,1827.61,0,2023-02-11,2023-02-12
+TXN-2577,Veteran,Dragonite,Dragon,TM Machine Use,Alola,Gym Badge Credit,115,1744.59,7,2023-03-16,2023-03-16
+TXN-2578,Youngster,Pikachu,Electric,Status Cure,Johto,Gym Badge Credit,167,3487.36,1,2023-01-29,2023-01-29
+TXN-2579,Bug Catcher,Corviknight,Steel,Full Heal,Kalos,Gym Badge Credit,156,3146.15,6,2023-05-17,2023-05-17
+TXN-2580,Veteran,Dragonite,Dragon,Full Heal,Unova,LP,154,1648.66,8,2023-07-20,2023-07-21
+TXN-2581,Rival,Lucario,Fighting,Berry Blending,Kalos,Gym Badge Credit,129,2199.13,8,2023-02-06,2023-02-06
+TXN-2582,Rival,Corviknight,Steel,Status Cure,Hoenn,Poke-Dollars,328,2630.16,7,2023-10-06,2023-10-07
+TXN-2583,Hex Maniac,Garchomp,Dragon,Status Cure,Hoenn,Gym Badge Credit,284,170.28,10,2023-08-29,2023-08-30
+TXN-2584,Rival,Snorlax,Normal,Status Cure,Alola,Gym Badge Credit,101,3137.48,13,2023-04-03,2023-04-03
+TXN-2585,Veteran,Greninja,Water,Berry Blending,Galar,Poke-Dollars,67,3017.44,11,2023-04-09,2023-04-09
+TXN-2586,Hiker,Dragonite,Dragon,Berry Blending,Kalos,Poke-Dollars,448,1628.14,9,2023-05-09,2023-05-10
+TXN-2587,Hex Maniac,Greninja,Water,Move Relearn,Hoenn,LP,355,1399.54,8,2023-07-15,2023-07-15
+TXN-2588,Hex Maniac,Greninja,Water,TM Machine Use,Kalos,Gym Badge Credit,238,991.71,1,2023-01-07,2023-01-08
+TXN-2589,Veteran,Pikachu,Electric,Move Relearn,Sinnoh,LP,483,1694.54,5,2023-03-04,2023-03-04
+TXN-2590,Dragon Tamer,Garchomp,Dragon,Move Relearn,Hoenn,Poke-Dollars,126,203.1,3,2023-05-08,2023-05-09
+TXN-2591,Youngster,Blastoise,Water,TM Machine Use,Alola,Poke-Dollars,327,2990.07,13,2023-07-17,2023-07-18
+TXN-2592,Bug Catcher,Gardevoir,Psychic,PC Deposit,Unova,Poke-Dollars,288,172.21,3,2023-08-15,2023-08-16
+TXN-2593,Rival,Metagross,Steel,Full Heal,Unova,Poke-Dollars,136,1185.23,4,2023-05-07,2023-05-08
+TXN-2594,Bug Catcher,Corviknight,Steel,Move Relearn,Hoenn,Poke-Dollars,402,3263.98,11,2023-01-18,2023-01-18
+TXN-2595,Rival,Gardevoir,Psychic,PC Deposit,Hoenn,LP,405,2586.48,2,2023-04-12,2023-04-12
+TXN-2596,Poke Fan,Corviknight,Steel,PC Deposit,Kanto,Gym Badge Credit,138,1020.8,13,2023-08-24,2023-08-25
+TXN-2597,Hiker,Corviknight,Steel,Berry Blending,Alola,Poke-Dollars,67,921.64,0,2023-02-18,2023-02-19
+TXN-2598,Dragon Tamer,Mimikyu,Ghost,Status Cure,Kanto,Gym Badge Credit,131,67.53,7,2023-09-24,2023-09-24
+TXN-2599,Youngster,Pikachu,Electric,Item Purchase,Hoenn,Poke-Dollars,10,2450.21,4,2023-12-07,2023-12-07
+TXN-2600,Veteran,Blastoise,Water,Status Cure,Kalos,LP,248,218.3,2,2023-04-17,2023-04-17
+TXN-2601,Bug Catcher,Sylveon,Fairy,Move Relearn,Sinnoh,LP,299,1887.48,9,2023-08-31,2023-08-31
+TXN-2602,Bug Catcher,Gardevoir,Psychic,Item Purchase,Johto,LP,105,3369.32,13,2023-07-19,2023-07-19
+TXN-2603,Veteran,Tyranitar,Rock,TM Machine Use,Galar,LP,135,427.67,6,2023-12-15,2023-12-15
+TXN-2604,Youngster,Gardevoir,Psychic,TM Machine Use,Hoenn,Gym Badge Credit,127,3135.96,6,2023-06-09,2023-06-10
+TXN-2605,Youngster,Sylveon,Fairy,Full Heal,Kalos,LP,57,3470.59,0,2023-06-15,2023-06-15
+TXN-2606,Hex Maniac,Snorlax,Normal,Item Purchase,Johto,LP,98,262.23,11,2023-03-23,2023-03-23
+TXN-2607,Poke Fan,Corviknight,Steel,TM Machine Use,Sinnoh,LP,497,3096.03,8,2023-11-19,2023-11-20
+TXN-2608,Rival,Snorlax,Normal,Item Purchase,Kalos,Poke-Dollars,246,1830.47,14,2023-01-22,2023-01-22
+TXN-2609,Hiker,Metagross,Steel,TM Machine Use,Kalos,LP,382,3177.47,1,2023-10-09,2023-10-09
+TXN-2610,Hex Maniac,Dragonite,Dragon,Full Heal,Hoenn,Gym Badge Credit,394,2021.05,4,2023-09-24,2023-09-24
+TXN-2611,Veteran,Snorlax,Normal,Full Heal,Johto,Poke-Dollars,281,2334.29,12,2023-03-04,2023-03-04
+TXN-2612,Hex Maniac,Mimikyu,Ghost,PC Deposit,Kalos,Gym Badge Credit,198,1926.04,13,2023-05-10,2023-05-10
+TXN-2613,Ace Trainer,Greninja,Water,PC Deposit,Galar,Poke-Dollars,496,3032.5,4,2023-09-04,2023-09-05
+TXN-2614,Veteran,Sylveon,Fairy,PC Deposit,Kanto,Gym Badge Credit,201,2581.99,13,2023-11-23,2023-11-23
+TXN-2615,Poke Fan,Greninja,Water,Berry Blending,Unova,Gym Badge Credit,456,1848.35,7,2023-06-02,2023-06-03
+TXN-2616,Rival,Gardevoir,Psychic,PC Deposit,Sinnoh,Gym Badge Credit,78,3045.15,13,2023-04-12,2023-04-13
+TXN-2617,Youngster,Venusaur,Grass,Full Heal,Sinnoh,Poke-Dollars,287,896.24,7,2023-07-04,2023-07-04
+TXN-2618,Ace Trainer,Garchomp,Dragon,Item Purchase,Johto,Gym Badge Credit,358,592.83,13,2023-01-27,2023-01-28
+TXN-2619,Bug Catcher,Dragonite,Dragon,Full Heal,Kalos,Gym Badge Credit,256,603.38,6,2023-12-08,2023-12-08
+TXN-2620,Rival,Venusaur,Grass,Item Purchase,Unova,Poke-Dollars,460,1202.33,6,2023-04-22,2023-04-23
+TXN-2621,Veteran,Lucario,Fighting,Status Cure,Johto,Gym Badge Credit,85,873.48,11,2023-02-27,2023-02-28
+TXN-2622,Dragon Tamer,Garchomp,Dragon,Full Heal,Kanto,Poke-Dollars,163,3258.81,10,2023-05-01,2023-05-01
+TXN-2623,Hiker,Garchomp,Dragon,PC Deposit,Kanto,LP,153,415.13,5,2023-11-21,2023-11-21
+TXN-2624,Ace Trainer,Corviknight,Steel,TM Machine Use,Alola,Gym Badge Credit,444,2461.52,5,2023-08-11,2023-08-11
+TXN-2625,Hiker,Greninja,Water,PC Deposit,Galar,Poke-Dollars,494,702.81,10,2023-06-16,2023-06-16
+TXN-2626,Poke Fan,Sylveon,Fairy,Item Purchase,Alola,LP,95,3091.65,8,2023-01-08,2023-01-08
+TXN-2627,Hex Maniac,Venusaur,Grass,TM Machine Use,Hoenn,Gym Badge Credit,194,3366.54,5,2023-03-27,2023-03-28
+TXN-2628,Ace Trainer,Garchomp,Dragon,Move Relearn,Alola,LP,294,1655.87,11,2023-05-22,2023-05-23
+TXN-2629,Hiker,Sylveon,Fairy,Berry Blending,Galar,Gym Badge Credit,471,3082.8,12,2023-10-27,2023-10-28
+TXN-2630,Bug Catcher,Gardevoir,Psychic,TM Machine Use,Alola,Poke-Dollars,229,67.75,12,2023-03-03,2023-03-04
+TXN-2631,Lass,Snorlax,Normal,Full Heal,Kalos,LP,78,2878.82,1,2023-07-22,2023-07-23
+TXN-2632,Veteran,Lucario,Fighting,Berry Blending,Alola,LP,56,838.76,1,2023-05-05,2023-05-06
+TXN-2633,Veteran,Sylveon,Fairy,Full Heal,Johto,LP,103,3185.02,12,2023-01-05,2023-01-06
+TXN-2634,Rival,Pikachu,Electric,Status Cure,Galar,LP,247,53.86,4,2023-01-22,2023-01-22
+TXN-2635,Poke Fan,Gengar,Ghost,Status Cure,Sinnoh,Gym Badge Credit,455,1968.83,14,2023-10-25,2023-10-25
+TXN-2636,Ace Trainer,Greninja,Water,TM Machine Use,Hoenn,Poke-Dollars,462,2660.39,3,2023-12-20,2023-12-21
+TXN-2637,Poke Fan,Charizard,Fire,Item Purchase,Galar,LP,213,942.47,10,2023-09-01,2023-09-02
+TXN-2638,Hiker,Charizard,Fire,Berry Blending,Johto,Poke-Dollars,409,716.31,1,2023-12-19,2023-12-19
+TXN-2639,Hex Maniac,Sylveon,Fairy,PC Deposit,Kanto,Gym Badge Credit,227,340.14,14,2023-11-02,2023-11-02
+TXN-2640,Veteran,Gengar,Ghost,Move Relearn,Unova,Poke-Dollars,483,1176.2,14,2023-03-21,2023-03-21
+TXN-2641,Veteran,Corviknight,Steel,Full Heal,Kanto,Poke-Dollars,441,1981.46,2,2023-07-10,2023-07-10
+TXN-2642,Hex Maniac,Venusaur,Grass,Full Heal,Kalos,Gym Badge Credit,350,449.66,6,2023-02-15,2023-02-16
+TXN-2643,Bug Catcher,Pikachu,Electric,Item Purchase,Unova,LP,48,1349.6,7,2023-05-08,2023-05-08
+TXN-2644,Poke Fan,Sylveon,Fairy,Move Relearn,Johto,Gym Badge Credit,109,81.3,11,2023-03-22,2023-03-23
+TXN-2645,Hiker,Corviknight,Steel,Berry Blending,Johto,LP,298,2874.44,12,2023-09-13,2023-09-14
+TXN-2646,Dragon Tamer,Corviknight,Steel,Berry Blending,Kalos,Gym Badge Credit,263,493.15,5,2023-02-16,2023-02-17
+TXN-2647,Veteran,Mimikyu,Ghost,Item Purchase,Hoenn,Poke-Dollars,231,1027.53,10,2023-12-18,2023-12-18
+TXN-2648,Rival,Dragonite,Dragon,Full Heal,Alola,LP,366,113.58,4,2023-11-13,2023-11-13
+TXN-2649,Veteran,Lucario,Fighting,Status Cure,Hoenn,Gym Badge Credit,32,1541.23,12,2023-06-23,2023-06-24
+TXN-2650,Youngster,Charizard,Fire,TM Machine Use,Johto,Gym Badge Credit,259,2948.42,0,2023-11-17,2023-11-18
+TXN-2651,Lass,Greninja,Water,Move Relearn,Johto,Gym Badge Credit,19,1402.92,7,2023-01-31,2023-02-01
+TXN-2652,Bug Catcher,Corviknight,Steel,Full Heal,Kalos,LP,255,669.27,2,2023-01-31,2023-01-31
+TXN-2653,Ace Trainer,Venusaur,Grass,Status Cure,Galar,Poke-Dollars,334,2650.26,14,2023-07-02,2023-07-03
+TXN-2654,Hiker,Blastoise,Water,Berry Blending,Kanto,Gym Badge Credit,109,2771.38,5,2023-11-27,2023-11-27
+TXN-2655,Hex Maniac,Tyranitar,Rock,Status Cure,Alola,Gym Badge Credit,299,649.45,2,2023-03-20,2023-03-21
+TXN-2656,Dragon Tamer,Corviknight,Steel,TM Machine Use,Hoenn,Poke-Dollars,189,2709.45,6,2023-12-26,2023-12-27
+TXN-2657,Rival,Blastoise,Water,TM Machine Use,Alola,Poke-Dollars,232,3318.18,12,2023-10-02,2023-10-03
+TXN-2658,Dragon Tamer,Charizard,Fire,Item Purchase,Hoenn,Poke-Dollars,403,624.0,13,2023-02-24,2023-02-24
+TXN-2659,Bug Catcher,Gengar,Ghost,TM Machine Use,Kanto,Poke-Dollars,259,2709.9,6,2023-03-06,2023-03-06
+TXN-2660,Youngster,Gengar,Ghost,PC Deposit,Johto,Gym Badge Credit,156,2494.57,11,2023-09-07,2023-09-08
+TXN-2661,Youngster,Sylveon,Fairy,Full Heal,Kalos,Gym Badge Credit,451,1683.83,14,2023-04-30,2023-04-30
+TXN-2662,Hex Maniac,Blastoise,Water,Move Relearn,Sinnoh,LP,105,249.83,8,2023-06-12,2023-06-13
+TXN-2663,Lass,Gardevoir,Psychic,Status Cure,Sinnoh,Gym Badge Credit,266,307.7,4,2023-10-13,2023-10-13
+TXN-2664,Poke Fan,Venusaur,Grass,Berry Blending,Alola,Gym Badge Credit,334,2990.83,14,2023-11-27,2023-11-27
+TXN-2665,Youngster,Metagross,Steel,Status Cure,Unova,Poke-Dollars,13,3466.01,7,2023-06-27,2023-06-27
+TXN-2666,Hex Maniac,Gardevoir,Psychic,Berry Blending,Unova,LP,25,2382.38,9,2023-08-13,2023-08-14
+TXN-2667,Lass,Tyranitar,Rock,TM Machine Use,Unova,Poke-Dollars,289,1588.56,9,2023-04-09,2023-04-09
+TXN-2668,Bug Catcher,Mimikyu,Ghost,TM Machine Use,Sinnoh,Gym Badge Credit,345,2284.13,7,2023-01-11,2023-01-11
+TXN-2669,Hiker,Mimikyu,Ghost,PC Deposit,Johto,Gym Badge Credit,256,2100.67,0,2023-12-19,2023-12-20
+TXN-2670,Bug Catcher,Sylveon,Fairy,Item Purchase,Kanto,Gym Badge Credit,267,1373.46,11,2023-07-13,2023-07-14
+TXN-2671,Hex Maniac,Metagross,Steel,Berry Blending,Alola,LP,485,276.41,4,2023-07-03,2023-07-04
+TXN-2672,Hiker,Sylveon,Fairy,Move Relearn,Galar,Poke-Dollars,393,2884.22,2,2023-03-10,2023-03-11
+TXN-2673,Hex Maniac,Charizard,Fire,PC Deposit,Hoenn,LP,169,1332.83,0,2023-05-09,2023-05-09
+TXN-2674,Bug Catcher,Venusaur,Grass,TM Machine Use,Kanto,Gym Badge Credit,484,2874.81,3,2023-01-21,2023-01-21
+TXN-2675,Veteran,Garchomp,Dragon,Item Purchase,Kalos,Gym Badge Credit,349,921.16,7,2023-09-06,2023-09-06
+TXN-2676,Veteran,Garchomp,Dragon,Status Cure,Kanto,Poke-Dollars,161,53.55,2,2023-12-28,2023-12-28
+TXN-2677,Bug Catcher,Greninja,Water,TM Machine Use,Alola,Poke-Dollars,405,598.34,9,2023-08-13,2023-08-13
+TXN-2678,Dragon Tamer,Blastoise,Water,Item Purchase,Johto,Poke-Dollars,187,1666.46,1,2023-10-14,2023-10-15
+TXN-2679,Dragon Tamer,Lucario,Fighting,Item Purchase,Unova,Poke-Dollars,172,3307.85,10,2023-05-31,2023-05-31
+TXN-2680,Youngster,Gardevoir,Psychic,Full Heal,Galar,Gym Badge Credit,389,402.57,8,2023-10-05,2023-10-05
+TXN-2681,Youngster,Lucario,Fighting,Berry Blending,Sinnoh,LP,42,2997.02,9,2023-12-23,2023-12-23
+TXN-2682,Hiker,Blastoise,Water,Item Purchase,Johto,Poke-Dollars,426,1868.23,4,2023-09-08,2023-09-09
+TXN-2683,Hiker,Lucario,Fighting,Move Relearn,Kanto,Poke-Dollars,454,2899.43,13,2023-04-08,2023-04-09
+TXN-2684,Veteran,Pikachu,Electric,Full Heal,Sinnoh,Poke-Dollars,188,1079.39,6,2023-10-18,2023-10-18
+TXN-2685,Dragon Tamer,Metagross,Steel,Full Heal,Hoenn,Gym Badge Credit,436,2947.82,10,2023-04-06,2023-04-07
+TXN-2686,Lass,Mimikyu,Ghost,PC Deposit,Unova,Gym Badge Credit,110,2716.24,10,2023-10-06,2023-10-07
+TXN-2687,Bug Catcher,Corviknight,Steel,Status Cure,Johto,Poke-Dollars,277,843.69,1,2023-06-28,2023-06-29
+TXN-2688,Lass,Sylveon,Fairy,TM Machine Use,Galar,Gym Badge Credit,332,503.11,8,2023-06-15,2023-06-16
+TXN-2689,Hiker,Charizard,Fire,Full Heal,Johto,LP,74,3044.79,12,2023-08-28,2023-08-29
+TXN-2690,Lass,Gardevoir,Psychic,Move Relearn,Unova,Gym Badge Credit,426,3373.17,8,2023-05-21,2023-05-22
+TXN-2691,Hex Maniac,Sylveon,Fairy,Berry Blending,Alola,Gym Badge Credit,177,157.99,3,2023-11-03,2023-11-04
+TXN-2692,Ace Trainer,Sylveon,Fairy,TM Machine Use,Galar,Poke-Dollars,339,2572.88,3,2023-10-11,2023-10-11
+TXN-2693,Veteran,Mimikyu,Ghost,Berry Blending,Galar,LP,52,3187.86,5,2023-03-24,2023-03-24
+TXN-2694,Dragon Tamer,Blastoise,Water,Berry Blending,Unova,Gym Badge Credit,53,3007.89,9,2023-02-05,2023-02-06
+TXN-2695,Poke Fan,Gardevoir,Psychic,PC Deposit,Johto,Poke-Dollars,294,3377.6,9,2023-09-29,2023-09-29
+TXN-2696,Veteran,Greninja,Water,TM Machine Use,Alola,LP,406,2672.32,9,2023-03-21,2023-03-21
+TXN-2697,Hex Maniac,Garchomp,Dragon,Move Relearn,Hoenn,Poke-Dollars,21,1575.93,5,2023-08-19,2023-08-20
+TXN-2698,Dragon Tamer,Metagross,Steel,Full Heal,Kalos,Poke-Dollars,104,1126.23,11,2023-06-01,2023-06-01
+TXN-2699,Hiker,Venusaur,Grass,Item Purchase,Alola,Gym Badge Credit,311,1156.56,0,2023-05-15,2023-05-16
+TXN-2700,Poke Fan,Gardevoir,Psychic,Move Relearn,Kalos,Gym Badge Credit,395,2549.26,13,2023-10-05,2023-10-06
+TXN-2701,Bug Catcher,Gengar,Ghost,TM Machine Use,Hoenn,LP,262,2623.14,13,2023-07-07,2023-07-08
+TXN-2702,Bug Catcher,Greninja,Water,PC Deposit,Galar,LP,251,741.24,8,2023-08-21,2023-08-21
+TXN-2703,Youngster,Gengar,Ghost,PC Deposit,Kanto,LP,44,3045.02,1,2023-01-01,2023-01-01
+TXN-2704,Rival,Blastoise,Water,Status Cure,Unova,Poke-Dollars,224,2516.49,4,2023-11-23,2023-11-23
+TXN-2705,Hex Maniac,Charizard,Fire,Move Relearn,Galar,Gym Badge Credit,346,1991.49,8,2023-09-17,2023-09-17
+TXN-2706,Dragon Tamer,Lucario,Fighting,Berry Blending,Galar,Gym Badge Credit,99,1676.79,3,2023-07-14,2023-07-15
+TXN-2707,Rival,Sylveon,Fairy,PC Deposit,Unova,Poke-Dollars,273,1924.15,10,2023-04-05,2023-04-06
+TXN-2708,Rival,Sylveon,Fairy,PC Deposit,Sinnoh,Poke-Dollars,102,599.4,2,2023-01-10,2023-01-10
+TXN-2709,Poke Fan,Mimikyu,Ghost,Status Cure,Unova,LP,419,752.77,14,2023-11-14,2023-11-15
+TXN-2710,Bug Catcher,Venusaur,Grass,Item Purchase,Kanto,Gym Badge Credit,467,364.52,6,2023-07-06,2023-07-07
+TXN-2711,Hiker,Mimikyu,Ghost,Berry Blending,Hoenn,Poke-Dollars,99,580.12,5,2023-11-14,2023-11-14
+TXN-2712,Veteran,Sylveon,Fairy,Item Purchase,Johto,Poke-Dollars,427,1615.24,7,2023-05-03,2023-05-04
+TXN-2713,Bug Catcher,Tyranitar,Rock,PC Deposit,Johto,LP,124,1879.72,2,2023-06-14,2023-06-14
+TXN-2714,Hex Maniac,Greninja,Water,Full Heal,Kalos,LP,114,111.62,4,2023-02-02,2023-02-03
+TXN-2715,Hex Maniac,Corviknight,Steel,TM Machine Use,Alola,LP,400,2798.95,9,2023-12-04,2023-12-04
+TXN-2716,Dragon Tamer,Mimikyu,Ghost,Berry Blending,Sinnoh,LP,205,1064.88,3,2023-10-03,2023-10-04
+TXN-2717,Veteran,Blastoise,Water,Move Relearn,Kanto,Gym Badge Credit,323,3195.83,14,2023-07-18,2023-07-19
+TXN-2718,Hiker,Charizard,Fire,TM Machine Use,Alola,Gym Badge Credit,123,3387.91,12,2023-04-08,2023-04-08
+TXN-2719,Dragon Tamer,Metagross,Steel,Status Cure,Alola,LP,84,689.83,3,2023-09-26,2023-09-26
+TXN-2720,Poke Fan,Dragonite,Dragon,Item Purchase,Galar,Gym Badge Credit,422,1644.24,3,2023-12-16,2023-12-16
+TXN-2721,Hiker,Greninja,Water,Full Heal,Sinnoh,Gym Badge Credit,385,54.25,9,2023-09-12,2023-09-12
+TXN-2722,Hiker,Pikachu,Electric,Full Heal,Galar,Poke-Dollars,429,2114.23,7,2023-10-10,2023-10-11
+TXN-2723,Rival,Blastoise,Water,Move Relearn,Unova,Gym Badge Credit,226,2145.21,5,2023-03-20,2023-03-21
+TXN-2724,Dragon Tamer,Gardevoir,Psychic,Status Cure,Johto,Gym Badge Credit,286,904.01,2,2023-11-10,2023-11-10
+TXN-2725,Ace Trainer,Pikachu,Electric,PC Deposit,Alola,LP,258,1976.52,9,2023-05-25,2023-05-26
+TXN-2726,Bug Catcher,Greninja,Water,Item Purchase,Kanto,LP,173,828.11,4,2023-06-15,2023-06-15
+TXN-2727,Dragon Tamer,Charizard,Fire,TM Machine Use,Hoenn,LP,403,604.85,5,2023-07-29,2023-07-29
+TXN-2728,Hiker,Lucario,Fighting,Item Purchase,Johto,Poke-Dollars,366,2297.74,4,2023-11-25,2023-11-26
+TXN-2729,Youngster,Corviknight,Steel,Status Cure,Galar,Poke-Dollars,466,1174.44,5,2023-06-14,2023-06-15
+TXN-2730,Hiker,Mimikyu,Ghost,Item Purchase,Hoenn,LP,417,2086.41,7,2023-02-26,2023-02-26
+TXN-2731,Hiker,Greninja,Water,PC Deposit,Hoenn,Poke-Dollars,201,1544.7,6,2023-02-19,2023-02-19
+TXN-2732,Veteran,Lucario,Fighting,Move Relearn,Sinnoh,Poke-Dollars,236,3446.01,4,2023-09-25,2023-09-25
+TXN-2733,Lass,Metagross,Steel,Move Relearn,Sinnoh,Gym Badge Credit,186,566.05,9,2023-12-04,2023-12-05
+TXN-2734,Veteran,Corviknight,Steel,Full Heal,Hoenn,Gym Badge Credit,108,1652.87,5,2023-02-04,2023-02-05
+TXN-2735,Dragon Tamer,Blastoise,Water,Full Heal,Kanto,Gym Badge Credit,45,2397.58,13,2023-01-23,2023-01-24
+TXN-2736,Youngster,Corviknight,Steel,Full Heal,Alola,LP,475,1414.63,3,2023-03-08,2023-03-09
+TXN-2737,Bug Catcher,Snorlax,Normal,Move Relearn,Johto,LP,496,3412.71,11,2023-04-02,2023-04-02
+TXN-2738,Youngster,Metagross,Steel,PC Deposit,Alola,LP,105,2540.51,8,2023-01-17,2023-01-17
+TXN-2739,Lass,Dragonite,Dragon,Move Relearn,Sinnoh,Poke-Dollars,161,2316.59,12,2023-04-14,2023-04-14
+TXN-2740,Dragon Tamer,Dragonite,Dragon,TM Machine Use,Hoenn,Gym Badge Credit,160,2661.85,3,2023-02-24,2023-02-24
+TXN-2741,Youngster,Venusaur,Grass,Move Relearn,Unova,Gym Badge Credit,199,3336.64,0,2023-09-06,2023-09-06
+TXN-2742,Hiker,Lucario,Fighting,Full Heal,Kalos,LP,233,3181.97,6,2023-04-09,2023-04-09
+TXN-2743,Youngster,Dragonite,Dragon,Status Cure,Johto,LP,46,2548.78,6,2023-02-20,2023-02-21
+TXN-2744,Poke Fan,Metagross,Steel,Full Heal,Johto,LP,277,2634.61,3,2023-01-17,2023-01-18
+TXN-2745,Dragon Tamer,Corviknight,Steel,Status Cure,Alola,LP,378,553.43,12,2023-10-20,2023-10-20
+TXN-2746,Bug Catcher,Sylveon,Fairy,PC Deposit,Alola,LP,192,404.63,13,2023-11-25,2023-11-25
+TXN-2747,Dragon Tamer,Tyranitar,Rock,PC Deposit,Kalos,LP,22,2019.62,2,2023-07-18,2023-07-19
+TXN-2748,Hiker,Charizard,Fire,Berry Blending,Unova,LP,288,113.37,7,2023-12-03,2023-12-04
+TXN-2749,Poke Fan,Mimikyu,Ghost,Berry Blending,Galar,Gym Badge Credit,226,1714.13,4,2023-09-08,2023-09-09
+TXN-2750,Poke Fan,Blastoise,Water,Berry Blending,Kanto,Poke-Dollars,364,775.71,9,2023-09-27,2023-09-28
+TXN-2751,Hiker,Dragonite,Dragon,PC Deposit,Alola,Poke-Dollars,370,1243.76,6,2023-11-16,2023-11-16
+TXN-2752,Hiker,Greninja,Water,Full Heal,Johto,Gym Badge Credit,295,2726.53,3,2023-12-26,2023-12-26
+TXN-2753,Poke Fan,Dragonite,Dragon,Full Heal,Alola,Gym Badge Credit,282,3297.27,3,2023-10-30,2023-10-30
+TXN-2754,Poke Fan,Venusaur,Grass,Full Heal,Hoenn,Poke-Dollars,378,299.84,7,2023-05-12,2023-05-12
+TXN-2755,Veteran,Tyranitar,Rock,Move Relearn,Hoenn,LP,71,1893.14,13,2023-01-26,2023-01-26
+TXN-2756,Poke Fan,Pikachu,Electric,Berry Blending,Johto,Poke-Dollars,93,3094.74,7,2023-07-07,2023-07-08
+TXN-2757,Ace Trainer,Mimikyu,Ghost,Full Heal,Johto,Gym Badge Credit,377,334.65,1,2023-04-24,2023-04-24
+TXN-2758,Ace Trainer,Metagross,Steel,Berry Blending,Johto,Poke-Dollars,226,2894.57,13,2023-11-07,2023-11-08
+TXN-2759,Bug Catcher,Charizard,Fire,Berry Blending,Unova,LP,351,1284.41,1,2023-02-06,2023-02-06
+TXN-2760,Ace Trainer,Garchomp,Dragon,TM Machine Use,Kalos,Gym Badge Credit,406,1161.23,2,2023-01-07,2023-01-07
+TXN-2761,Poke Fan,Snorlax,Normal,Move Relearn,Alola,Gym Badge Credit,196,3422.26,14,2023-04-17,2023-04-17
+TXN-2762,Youngster,Corviknight,Steel,TM Machine Use,Unova,Poke-Dollars,28,742.96,11,2023-12-02,2023-12-02
+TXN-2763,Lass,Mimikyu,Ghost,PC Deposit,Alola,Gym Badge Credit,186,2441.52,11,2023-09-09,2023-09-09
+TXN-2764,Poke Fan,Charizard,Fire,Full Heal,Galar,Poke-Dollars,109,2883.97,2,2023-02-10,2023-02-11
+TXN-2765,Rival,Garchomp,Dragon,Move Relearn,Galar,Poke-Dollars,405,192.08,0,2023-08-28,2023-08-29
+TXN-2766,Poke Fan,Greninja,Water,PC Deposit,Kanto,Gym Badge Credit,454,2362.83,14,2023-11-24,2023-11-25
+TXN-2767,Ace Trainer,Gengar,Ghost,PC Deposit,Hoenn,Gym Badge Credit,242,3332.85,13,2023-02-01,2023-02-01
+TXN-2768,Hex Maniac,Sylveon,Fairy,TM Machine Use,Unova,Poke-Dollars,412,478.56,2,2023-07-04,2023-07-04
+TXN-2769,Dragon Tamer,Mimikyu,Ghost,Full Heal,Alola,Gym Badge Credit,85,3141.96,5,2023-10-13,2023-10-14
+TXN-2770,Youngster,Corviknight,Steel,Item Purchase,Hoenn,Gym Badge Credit,274,2101.98,7,2023-08-01,2023-08-01
+TXN-2771,Youngster,Venusaur,Grass,Berry Blending,Alola,LP,464,2177.29,12,2023-07-08,2023-07-08
+TXN-2772,Hex Maniac,Pikachu,Electric,Status Cure,Kanto,Gym Badge Credit,293,2164.66,11,2023-12-29,2023-12-30
+TXN-2773,Lass,Gardevoir,Psychic,Berry Blending,Alola,Poke-Dollars,215,1080.98,13,2023-01-30,2023-01-30
+TXN-2774,Rival,Lucario,Fighting,Berry Blending,Kalos,Poke-Dollars,232,3276.45,9,2023-11-12,2023-11-13
+TXN-2775,Youngster,Sylveon,Fairy,Status Cure,Sinnoh,Gym Badge Credit,393,3318.36,5,2023-05-17,2023-05-17
+TXN-2776,Hex Maniac,Pikachu,Electric,Item Purchase,Kanto,LP,61,2207.3,4,2023-09-28,2023-09-29
+TXN-2777,Bug Catcher,Metagross,Steel,PC Deposit,Galar,Gym Badge Credit,348,2752.81,14,2023-01-21,2023-01-21
+TXN-2778,Ace Trainer,Blastoise,Water,Status Cure,Unova,Gym Badge Credit,376,2162.29,3,2023-02-06,2023-02-06
+TXN-2779,Hiker,Gardevoir,Psychic,Status Cure,Kalos,LP,153,1721.17,2,2023-06-05,2023-06-06
+TXN-2780,Hex Maniac,Venusaur,Grass,Move Relearn,Kanto,Gym Badge Credit,382,2329.83,12,2023-02-09,2023-02-09
+TXN-2781,Rival,Mimikyu,Ghost,Move Relearn,Kalos,Poke-Dollars,78,1957.86,3,2023-04-21,2023-04-21
+TXN-2782,Hex Maniac,Venusaur,Grass,Move Relearn,Unova,LP,108,2111.29,13,2023-09-23,2023-09-24
+TXN-2783,Hex Maniac,Gengar,Ghost,PC Deposit,Unova,LP,405,2754.22,6,2023-02-19,2023-02-19
+TXN-2784,Lass,Corviknight,Steel,Status Cure,Unova,Poke-Dollars,34,1709.12,0,2023-02-21,2023-02-22
+TXN-2785,Veteran,Sylveon,Fairy,Full Heal,Galar,Gym Badge Credit,445,190.6,6,2023-04-29,2023-04-29
+TXN-2786,Poke Fan,Greninja,Water,Status Cure,Johto,Gym Badge Credit,388,615.8,0,2023-09-30,2023-09-30
+TXN-2787,Hiker,Metagross,Steel,PC Deposit,Sinnoh,LP,478,1563.19,1,2023-07-17,2023-07-17
+TXN-2788,Veteran,Corviknight,Steel,Move Relearn,Hoenn,Poke-Dollars,493,2550.65,14,2023-04-08,2023-04-08
+TXN-2789,Veteran,Corviknight,Steel,PC Deposit,Unova,LP,62,2096.81,3,2023-04-09,2023-04-10
+TXN-2790,Veteran,Gardevoir,Psychic,Move Relearn,Galar,Gym Badge Credit,160,2293.51,0,2023-09-27,2023-09-27
+TXN-2791,Rival,Mimikyu,Ghost,PC Deposit,Kalos,Gym Badge Credit,153,1703.51,10,2023-12-03,2023-12-04
+TXN-2792,Hiker,Gengar,Ghost,TM Machine Use,Unova,Poke-Dollars,66,2174.31,11,2023-05-08,2023-05-08
+TXN-2793,Veteran,Tyranitar,Rock,Full Heal,Alola,LP,48,1185.11,10,2023-10-19,2023-10-19
+TXN-2794,Dragon Tamer,Garchomp,Dragon,Move Relearn,Johto,LP,118,1672.13,14,2023-11-17,2023-11-17
+TXN-2795,Dragon Tamer,Gengar,Ghost,Move Relearn,Sinnoh,Gym Badge Credit,190,2617.76,10,2023-04-02,2023-04-02
+TXN-2796,Bug Catcher,Blastoise,Water,Status Cure,Galar,Poke-Dollars,51,3057.82,8,2023-10-13,2023-10-14
+TXN-2797,Veteran,Greninja,Water,Item Purchase,Sinnoh,Gym Badge Credit,195,1546.11,11,2023-10-13,2023-10-14
+TXN-2798,Lass,Metagross,Steel,Item Purchase,Alola,Poke-Dollars,432,200.63,5,2023-08-01,2023-08-02
+TXN-2799,Hex Maniac,Dragonite,Dragon,PC Deposit,Galar,Gym Badge Credit,407,607.77,12,2023-02-24,2023-02-25
+TXN-2800,Bug Catcher,Greninja,Water,Berry Blending,Kalos,Gym Badge Credit,232,121.97,0,2023-11-23,2023-11-23
+TXN-2801,Youngster,Pikachu,Electric,Berry Blending,Kanto,Poke-Dollars,131,2303.76,0,2023-10-23,2023-10-24
+TXN-2802,Hex Maniac,Sylveon,Fairy,Status Cure,Hoenn,Gym Badge Credit,142,1196.49,5,2023-07-03,2023-07-04
+TXN-2803,Lass,Sylveon,Fairy,PC Deposit,Johto,Poke-Dollars,172,1921.55,3,2023-12-12,2023-12-12
+TXN-2804,Hiker,Corviknight,Steel,Full Heal,Unova,LP,224,1751.81,3,2023-08-23,2023-08-23
+TXN-2805,Bug Catcher,Gengar,Ghost,Status Cure,Alola,Poke-Dollars,230,331.27,14,2023-12-26,2023-12-26
+TXN-2806,Ace Trainer,Mimikyu,Ghost,Move Relearn,Hoenn,Poke-Dollars,244,1441.25,10,2023-12-07,2023-12-07
+TXN-2807,Youngster,Corviknight,Steel,Full Heal,Kanto,Gym Badge Credit,340,810.94,14,2023-08-07,2023-08-08
+TXN-2808,Rival,Snorlax,Normal,PC Deposit,Hoenn,Gym Badge Credit,155,1493.48,5,2023-02-23,2023-02-24
+TXN-2809,Poke Fan,Dragonite,Dragon,Move Relearn,Sinnoh,Gym Badge Credit,248,752.35,14,2023-03-27,2023-03-27
+TXN-2810,Rival,Tyranitar,Rock,TM Machine Use,Sinnoh,Poke-Dollars,85,2949.56,13,2023-04-03,2023-04-03
+TXN-2811,Lass,Mimikyu,Ghost,Berry Blending,Kanto,Gym Badge Credit,18,650.97,11,2023-10-09,2023-10-09
+TXN-2812,Hiker,Dragonite,Dragon,PC Deposit,Sinnoh,Gym Badge Credit,83,3364.69,10,2023-07-25,2023-07-26
+TXN-2813,Veteran,Garchomp,Dragon,TM Machine Use,Kanto,LP,451,1484.88,6,2023-09-16,2023-09-17
+TXN-2814,Poke Fan,Gardevoir,Psychic,TM Machine Use,Galar,LP,410,2969.55,8,2023-06-22,2023-06-22
+TXN-2815,Veteran,Tyranitar,Rock,Move Relearn,Kanto,Poke-Dollars,262,2219.24,9,2023-12-03,2023-12-03
+TXN-2816,Lass,Gardevoir,Psychic,PC Deposit,Kalos,Poke-Dollars,239,2586.96,4,2023-03-22,2023-03-23
+TXN-2817,Hiker,Metagross,Steel,Move Relearn,Sinnoh,LP,16,2698.65,8,2023-10-01,2023-10-01
+TXN-2818,Hex Maniac,Charizard,Fire,PC Deposit,Unova,Poke-Dollars,183,1791.71,3,2023-11-04,2023-11-04
+TXN-2819,Dragon Tamer,Dragonite,Dragon,TM Machine Use,Kalos,Poke-Dollars,150,1924.39,12,2023-08-15,2023-08-16
+TXN-2820,Hex Maniac,Corviknight,Steel,TM Machine Use,Galar,LP,177,1823.29,9,2023-06-30,2023-06-30
+TXN-2821,Hex Maniac,Tyranitar,Rock,TM Machine Use,Alola,LP,179,2078.8,1,2023-06-11,2023-06-12
+TXN-2822,Youngster,Tyranitar,Rock,Item Purchase,Johto,Poke-Dollars,402,151.41,2,2023-10-09,2023-10-09
+TXN-2823,Hex Maniac,Gengar,Ghost,Berry Blending,Kanto,Poke-Dollars,443,1414.53,12,2023-06-16,2023-06-16
+TXN-2824,Ace Trainer,Corviknight,Steel,Status Cure,Sinnoh,Gym Badge Credit,292,2141.35,10,2023-07-10,2023-07-11
+TXN-2825,Bug Catcher,Charizard,Fire,Move Relearn,Kalos,Poke-Dollars,131,2112.15,0,2023-07-31,2023-08-01
+TXN-2826,Rival,Gengar,Ghost,Move Relearn,Galar,Gym Badge Credit,203,2785.7,13,2023-11-21,2023-11-21
+TXN-2827,Dragon Tamer,Dragonite,Dragon,Berry Blending,Galar,LP,14,2309.78,13,2023-08-09,2023-08-10
+TXN-2828,Hex Maniac,Venusaur,Grass,Item Purchase,Hoenn,LP,38,3472.86,5,2023-06-15,2023-06-15
+TXN-2829,Lass,Mimikyu,Ghost,Status Cure,Galar,LP,174,1029.3,12,2023-11-08,2023-11-08
+TXN-2830,Lass,Venusaur,Grass,PC Deposit,Kalos,LP,431,1289.07,5,2023-05-04,2023-05-05
+TXN-2831,Poke Fan,Mimikyu,Ghost,Move Relearn,Kalos,Poke-Dollars,348,1374.27,0,2023-10-16,2023-10-16
+TXN-2832,Veteran,Pikachu,Electric,Status Cure,Hoenn,Poke-Dollars,145,1657.05,10,2023-10-07,2023-10-07
+TXN-2833,Ace Trainer,Gengar,Ghost,PC Deposit,Unova,Gym Badge Credit,374,2934.19,12,2023-04-20,2023-04-21
+TXN-2834,Ace Trainer,Metagross,Steel,Move Relearn,Johto,LP,330,863.48,2,2023-07-12,2023-07-13
+TXN-2835,Youngster,Gengar,Ghost,Move Relearn,Unova,Poke-Dollars,351,2727.2,4,2023-10-09,2023-10-09
+TXN-2836,Hex Maniac,Blastoise,Water,Item Purchase,Kanto,Gym Badge Credit,154,1448.32,2,2023-05-11,2023-05-12
+TXN-2837,Poke Fan,Corviknight,Steel,Item Purchase,Alola,Gym Badge Credit,336,2126.4,9,2023-07-04,2023-07-05
+TXN-2838,Hex Maniac,Greninja,Water,Item Purchase,Kanto,Gym Badge Credit,226,2232.26,2,2023-08-20,2023-08-21
+TXN-2839,Youngster,Dragonite,Dragon,PC Deposit,Hoenn,LP,310,1336.33,13,2023-08-18,2023-08-19
+TXN-2840,Dragon Tamer,Tyranitar,Rock,Berry Blending,Sinnoh,Gym Badge Credit,141,1818.52,9,2023-07-23,2023-07-23
+TXN-2841,Ace Trainer,Blastoise,Water,TM Machine Use,Sinnoh,LP,301,1474.96,2,2023-01-01,2023-01-01
+TXN-2842,Bug Catcher,Dragonite,Dragon,Status Cure,Sinnoh,Gym Badge Credit,79,288.51,4,2023-01-18,2023-01-18
+TXN-2843,Rival,Tyranitar,Rock,Move Relearn,Sinnoh,Gym Badge Credit,261,1558.22,12,2023-05-26,2023-05-27
+TXN-2844,Hiker,Dragonite,Dragon,PC Deposit,Unova,Gym Badge Credit,424,386.01,4,2023-11-02,2023-11-03
+TXN-2845,Youngster,Corviknight,Steel,Move Relearn,Alola,Poke-Dollars,284,1447.32,3,2023-01-09,2023-01-10
+TXN-2846,Veteran,Charizard,Fire,TM Machine Use,Kanto,LP,454,2095.57,0,2023-09-23,2023-09-24
+TXN-2847,Rival,Blastoise,Water,TM Machine Use,Kanto,Gym Badge Credit,373,2048.98,4,2023-03-11,2023-03-12
+TXN-2848,Veteran,Gardevoir,Psychic,PC Deposit,Galar,LP,191,2336.04,9,2023-06-04,2023-06-05
+TXN-2849,Ace Trainer,Sylveon,Fairy,Move Relearn,Hoenn,LP,176,378.65,4,2023-01-04,2023-01-05
+TXN-2850,Rival,Gardevoir,Psychic,Full Heal,Hoenn,Gym Badge Credit,100,2299.83,3,2023-06-03,2023-06-03
+TXN-2851,Ace Trainer,Blastoise,Water,Berry Blending,Kanto,Gym Badge Credit,211,1126.91,5,2023-04-24,2023-04-24
+TXN-2852,Poke Fan,Metagross,Steel,Status Cure,Sinnoh,Poke-Dollars,355,1426.71,9,2023-04-20,2023-04-21
+TXN-2853,Dragon Tamer,Venusaur,Grass,Berry Blending,Unova,Gym Badge Credit,28,3010.05,3,2023-06-11,2023-06-12
+TXN-2854,Lass,Venusaur,Grass,Berry Blending,Unova,LP,48,81.15,13,2023-01-12,2023-01-13
+TXN-2855,Veteran,Mimikyu,Ghost,Status Cure,Unova,LP,135,2080.02,6,2023-12-20,2023-12-20
+TXN-2856,Dragon Tamer,Lucario,Fighting,Item Purchase,Alola,Poke-Dollars,460,2115.56,6,2023-05-22,2023-05-22
+TXN-2857,Youngster,Sylveon,Fairy,TM Machine Use,Alola,Gym Badge Credit,182,1418.48,1,2023-10-11,2023-10-12
+TXN-2858,Bug Catcher,Pikachu,Electric,Berry Blending,Kalos,LP,150,867.75,2,2023-09-19,2023-09-20
+TXN-2859,Rival,Charizard,Fire,Full Heal,Galar,LP,251,859.63,0,2023-10-12,2023-10-12
+TXN-2860,Dragon Tamer,Dragonite,Dragon,Item Purchase,Unova,LP,229,3098.8,7,2023-10-20,2023-10-20
+TXN-2861,Hex Maniac,Charizard,Fire,PC Deposit,Sinnoh,LP,135,1574.98,8,2023-10-20,2023-10-20
+TXN-2862,Dragon Tamer,Sylveon,Fairy,Item Purchase,Galar,LP,67,1191.57,3,2023-03-21,2023-03-21
+TXN-2863,Youngster,Snorlax,Normal,Status Cure,Unova,Gym Badge Credit,157,1598.28,5,2023-02-18,2023-02-19
+TXN-2864,Poke Fan,Snorlax,Normal,PC Deposit,Alola,Poke-Dollars,485,2359.4,8,2023-01-20,2023-01-20
+TXN-2865,Poke Fan,Metagross,Steel,TM Machine Use,Johto,Gym Badge Credit,465,552.86,5,2023-08-24,2023-08-24
+TXN-2866,Bug Catcher,Gengar,Ghost,Move Relearn,Kanto,Poke-Dollars,326,1600.55,13,2023-07-02,2023-07-03
+TXN-2867,Hiker,Gardevoir,Psychic,TM Machine Use,Kalos,LP,392,2078.2,11,2023-03-21,2023-03-21
+TXN-2868,Bug Catcher,Metagross,Steel,Item Purchase,Unova,Poke-Dollars,370,3322.61,11,2023-03-12,2023-03-12
+TXN-2869,Rival,Lucario,Fighting,Full Heal,Unova,Poke-Dollars,432,921.22,11,2023-05-16,2023-05-16
+TXN-2870,Veteran,Lucario,Fighting,TM Machine Use,Johto,Poke-Dollars,10,1289.42,8,2023-07-07,2023-07-08
+TXN-2871,Veteran,Lucario,Fighting,TM Machine Use,Galar,Gym Badge Credit,396,1358.79,14,2023-10-26,2023-10-26
+TXN-2872,Dragon Tamer,Blastoise,Water,TM Machine Use,Johto,Gym Badge Credit,470,2139.11,3,2023-05-08,2023-05-09
+TXN-2873,Veteran,Tyranitar,Rock,TM Machine Use,Kalos,LP,357,1280.73,7,2023-04-30,2023-05-01
+TXN-2874,Hiker,Gardevoir,Psychic,PC Deposit,Unova,Poke-Dollars,199,1890.62,8,2023-05-12,2023-05-12
+TXN-2875,Lass,Corviknight,Steel,Item Purchase,Kalos,Poke-Dollars,200,2747.18,3,2023-06-03,2023-06-03
+TXN-2876,Poke Fan,Gengar,Ghost,PC Deposit,Unova,Poke-Dollars,378,2483.58,4,2023-02-17,2023-02-17
+TXN-2877,Dragon Tamer,Gardevoir,Psychic,Status Cure,Unova,Poke-Dollars,418,1589.97,13,2023-10-20,2023-10-20
+TXN-2878,Rival,Mimikyu,Ghost,Item Purchase,Unova,LP,321,3031.55,7,2023-07-24,2023-07-25
+TXN-2879,Dragon Tamer,Greninja,Water,Move Relearn,Sinnoh,Gym Badge Credit,426,1975.58,11,2023-10-19,2023-10-19
+TXN-2880,Ace Trainer,Mimikyu,Ghost,Status Cure,Hoenn,Gym Badge Credit,431,1912.68,9,2023-04-22,2023-04-22
+TXN-2881,Ace Trainer,Greninja,Water,Move Relearn,Sinnoh,Poke-Dollars,126,167.95,13,2023-02-09,2023-02-09
+TXN-2882,Ace Trainer,Pikachu,Electric,Item Purchase,Kanto,Gym Badge Credit,143,3454.09,5,2023-06-16,2023-06-17
+TXN-2883,Hiker,Mimikyu,Ghost,Status Cure,Alola,Poke-Dollars,67,474.25,11,2023-09-05,2023-09-05
+TXN-2884,Veteran,Sylveon,Fairy,Item Purchase,Kalos,LP,53,847.4,6,2023-03-30,2023-03-30
+TXN-2885,Hex Maniac,Lucario,Fighting,PC Deposit,Hoenn,LP,182,228.35,2,2023-09-07,2023-09-08
+TXN-2886,Dragon Tamer,Blastoise,Water,TM Machine Use,Kanto,Gym Badge Credit,169,2258.01,6,2023-12-20,2023-12-21
+TXN-2887,Hex Maniac,Mimikyu,Ghost,PC Deposit,Galar,Poke-Dollars,182,825.22,11,2023-12-26,2023-12-26
+TXN-2888,Hiker,Snorlax,Normal,Full Heal,Unova,LP,326,671.04,13,2023-10-23,2023-10-23
+TXN-2889,Poke Fan,Sylveon,Fairy,PC Deposit,Unova,Gym Badge Credit,312,355.52,7,2023-02-18,2023-02-18
+TXN-2890,Dragon Tamer,Metagross,Steel,Berry Blending,Alola,LP,158,406.42,9,2023-11-01,2023-11-01
+TXN-2891,Hiker,Greninja,Water,PC Deposit,Alola,LP,89,2067.11,5,2023-11-25,2023-11-25
+TXN-2892,Veteran,Mimikyu,Ghost,Berry Blending,Alola,Poke-Dollars,383,2424.32,14,2023-06-03,2023-06-04
+TXN-2893,Poke Fan,Sylveon,Fairy,PC Deposit,Kanto,Gym Badge Credit,222,1420.96,9,2023-01-20,2023-01-21
+TXN-2894,Veteran,Garchomp,Dragon,Berry Blending,Sinnoh,Poke-Dollars,212,1705.64,8,2023-10-23,2023-10-23
+TXN-2895,Hiker,Tyranitar,Rock,Berry Blending,Kalos,Gym Badge Credit,261,2416.59,12,2023-07-15,2023-07-15
+TXN-2896,Rival,Corviknight,Steel,TM Machine Use,Sinnoh,LP,238,109.96,5,2023-02-10,2023-02-11
+TXN-2897,Poke Fan,Venusaur,Grass,Item Purchase,Galar,Poke-Dollars,173,1164.8,11,2023-01-29,2023-01-29
+TXN-2898,Youngster,Gardevoir,Psychic,PC Deposit,Kalos,Poke-Dollars,236,3407.19,8,2023-06-21,2023-06-21
+TXN-2899,Poke Fan,Tyranitar,Rock,Berry Blending,Unova,Poke-Dollars,156,2051.39,12,2023-06-28,2023-06-28
+TXN-2900,Veteran,Snorlax,Normal,Full Heal,Hoenn,Poke-Dollars,29,927.07,3,2023-08-11,2023-08-11
+TXN-2901,Dragon Tamer,Sylveon,Fairy,TM Machine Use,Hoenn,Gym Badge Credit,450,1849.97,7,2023-08-02,2023-08-02
+TXN-2902,Dragon Tamer,Sylveon,Fairy,Move Relearn,Unova,Gym Badge Credit,411,1232.15,10,2023-03-03,2023-03-04
+TXN-2903,Dragon Tamer,Pikachu,Electric,Item Purchase,Johto,Poke-Dollars,56,1886.25,3,2023-04-27,2023-04-27
+TXN-2904,Hex Maniac,Tyranitar,Rock,TM Machine Use,Galar,Poke-Dollars,242,483.81,1,2023-12-01,2023-12-01
+TXN-2905,Poke Fan,Greninja,Water,Berry Blending,Hoenn,Gym Badge Credit,314,507.87,9,2023-11-05,2023-11-05
+TXN-2906,Youngster,Pikachu,Electric,Berry Blending,Unova,Gym Badge Credit,23,545.22,10,2023-01-06,2023-01-07
+TXN-2907,Hex Maniac,Charizard,Fire,Item Purchase,Hoenn,Poke-Dollars,152,3292.38,8,2023-11-21,2023-11-22
+TXN-2908,Ace Trainer,Corviknight,Steel,Full Heal,Kalos,Gym Badge Credit,424,2578.5,4,2023-11-20,2023-11-21
+TXN-2909,Veteran,Sylveon,Fairy,Full Heal,Johto,Poke-Dollars,10,610.22,3,2023-07-15,2023-07-16
+TXN-2910,Veteran,Gardevoir,Psychic,TM Machine Use,Sinnoh,Poke-Dollars,382,699.8,1,2023-01-28,2023-01-28
+TXN-2911,Bug Catcher,Snorlax,Normal,Status Cure,Kalos,Poke-Dollars,63,2571.36,0,2023-06-06,2023-06-07
+TXN-2912,Rival,Gardevoir,Psychic,Item Purchase,Sinnoh,LP,383,588.77,10,2023-09-26,2023-09-26
+TXN-2913,Poke Fan,Garchomp,Dragon,Item Purchase,Unova,Poke-Dollars,268,859.24,6,2023-01-22,2023-01-22
+TXN-2914,Youngster,Greninja,Water,Move Relearn,Alola,Gym Badge Credit,153,3373.55,5,2023-06-13,2023-06-14
+TXN-2915,Ace Trainer,Gengar,Ghost,Status Cure,Kalos,LP,480,930.81,14,2023-10-04,2023-10-05
+TXN-2916,Poke Fan,Venusaur,Grass,Item Purchase,Kalos,Gym Badge Credit,450,2332.63,14,2023-10-17,2023-10-18
+TXN-2917,Hex Maniac,Charizard,Fire,Berry Blending,Unova,Gym Badge Credit,468,3426.28,1,2023-03-18,2023-03-19
+TXN-2918,Youngster,Sylveon,Fairy,Full Heal,Unova,Gym Badge Credit,21,1341.32,7,2023-06-17,2023-06-18
+TXN-2919,Poke Fan,Mimikyu,Ghost,Berry Blending,Galar,Poke-Dollars,339,110.43,10,2023-09-15,2023-09-15
+TXN-2920,Poke Fan,Charizard,Fire,Item Purchase,Johto,Gym Badge Credit,233,892.31,3,2023-12-24,2023-12-25
+TXN-2921,Lass,Snorlax,Normal,Item Purchase,Galar,Gym Badge Credit,281,2916.53,7,2023-04-24,2023-04-25
+TXN-2922,Ace Trainer,Gengar,Ghost,Item Purchase,Kanto,Gym Badge Credit,465,3032.9,14,2023-03-20,2023-03-21
+TXN-2923,Poke Fan,Blastoise,Water,PC Deposit,Johto,LP,367,2701.39,6,2023-01-26,2023-01-26
+TXN-2924,Hex Maniac,Sylveon,Fairy,TM Machine Use,Galar,Poke-Dollars,469,440.23,4,2023-12-11,2023-12-12
+TXN-2925,Hiker,Dragonite,Dragon,Move Relearn,Sinnoh,Poke-Dollars,417,2794.51,9,2023-07-21,2023-07-21
+TXN-2926,Dragon Tamer,Metagross,Steel,TM Machine Use,Johto,LP,165,3219.44,9,2023-08-17,2023-08-18
+TXN-2927,Poke Fan,Lucario,Fighting,PC Deposit,Alola,Gym Badge Credit,382,2122.1,11,2023-11-01,2023-11-02
+TXN-2928,Rival,Garchomp,Dragon,Full Heal,Unova,LP,17,3296.02,7,2023-10-22,2023-10-22
+TXN-2929,Hiker,Gengar,Ghost,Full Heal,Alola,LP,131,2902.59,13,2023-09-16,2023-09-17
+TXN-2930,Lass,Snorlax,Normal,Full Heal,Kanto,Poke-Dollars,357,2351.05,8,2023-02-16,2023-02-16
+TXN-2931,Ace Trainer,Greninja,Water,Move Relearn,Hoenn,Poke-Dollars,173,2041.29,4,2023-04-24,2023-04-24
+TXN-2932,Poke Fan,Lucario,Fighting,Status Cure,Hoenn,LP,99,1252.58,9,2023-08-10,2023-08-10
+TXN-2933,Bug Catcher,Greninja,Water,Berry Blending,Sinnoh,Gym Badge Credit,145,599.54,4,2023-05-29,2023-05-30
+TXN-2934,Lass,Corviknight,Steel,Item Purchase,Kalos,Poke-Dollars,195,2137.09,1,2023-07-21,2023-07-22
+TXN-2935,Ace Trainer,Sylveon,Fairy,Berry Blending,Alola,Gym Badge Credit,325,1147.48,4,2023-03-17,2023-03-18
+TXN-2936,Hex Maniac,Dragonite,Dragon,Berry Blending,Galar,Poke-Dollars,187,3039.21,2,2023-03-09,2023-03-09
+TXN-2937,Veteran,Venusaur,Grass,Berry Blending,Hoenn,Gym Badge Credit,37,3477.01,6,2023-06-22,2023-06-23
+TXN-2938,Rival,Mimikyu,Ghost,Item Purchase,Kalos,Gym Badge Credit,229,2645.88,9,2023-02-12,2023-02-12
+TXN-2939,Hiker,Blastoise,Water,Berry Blending,Hoenn,Gym Badge Credit,366,362.16,4,2023-09-01,2023-09-02
+TXN-2940,Rival,Gengar,Ghost,Status Cure,Johto,LP,50,1045.97,7,2023-10-20,2023-10-20
+TXN-2941,Lass,Gardevoir,Psychic,PC Deposit,Galar,Poke-Dollars,237,426.43,0,2023-01-26,2023-01-26
+TXN-2942,Rival,Tyranitar,Rock,Move Relearn,Kalos,Gym Badge Credit,201,2294.27,2,2023-10-08,2023-10-08
+TXN-2943,Dragon Tamer,Snorlax,Normal,PC Deposit,Hoenn,Gym Badge Credit,420,2689.91,2,2023-07-24,2023-07-25
+TXN-2944,Poke Fan,Blastoise,Water,PC Deposit,Kalos,LP,456,3243.58,8,2023-05-15,2023-05-15
+TXN-2945,Hex Maniac,Tyranitar,Rock,TM Machine Use,Kanto,LP,154,1561.69,4,2023-02-13,2023-02-13
+TXN-2946,Ace Trainer,Pikachu,Electric,Item Purchase,Kanto,Gym Badge Credit,210,3159.75,11,2023-07-24,2023-07-24
+TXN-2947,Hiker,Greninja,Water,Berry Blending,Galar,Gym Badge Credit,426,3078.72,8,2023-09-14,2023-09-14
+TXN-2948,Dragon Tamer,Venusaur,Grass,Item Purchase,Unova,Poke-Dollars,221,1144.33,12,2023-08-11,2023-08-11
+TXN-2949,Lass,Mimikyu,Ghost,Berry Blending,Sinnoh,Poke-Dollars,470,3047.71,8,2023-12-24,2023-12-24
+TXN-2950,Dragon Tamer,Snorlax,Normal,Status Cure,Hoenn,LP,229,1346.07,0,2023-03-08,2023-03-09
+TXN-2951,Veteran,Greninja,Water,Move Relearn,Hoenn,LP,249,1074.2,1,2023-03-11,2023-03-12
+TXN-2952,Hex Maniac,Tyranitar,Rock,Full Heal,Galar,Poke-Dollars,422,2289.31,4,2023-09-04,2023-09-04
+TXN-2953,Dragon Tamer,Snorlax,Normal,PC Deposit,Johto,Poke-Dollars,406,1182.92,3,2023-10-14,2023-10-15
+TXN-2954,Rival,Venusaur,Grass,Full Heal,Hoenn,Poke-Dollars,55,2224.22,14,2023-04-12,2023-04-13
+TXN-2955,Veteran,Gardevoir,Psychic,Move Relearn,Alola,Poke-Dollars,44,2153.92,9,2023-09-07,2023-09-07
+TXN-2956,Hiker,Corviknight,Steel,PC Deposit,Alola,Gym Badge Credit,262,1993.86,8,2023-07-22,2023-07-22
+TXN-2957,Hex Maniac,Pikachu,Electric,Full Heal,Alola,Gym Badge Credit,399,1362.45,6,2023-11-30,2023-11-30
+TXN-2958,Dragon Tamer,Dragonite,Dragon,Full Heal,Alola,Gym Badge Credit,91,1942.32,5,2023-10-20,2023-10-21
+TXN-2959,Veteran,Gardevoir,Psychic,TM Machine Use,Galar,LP,380,2107.87,6,2023-04-11,2023-04-11
+TXN-2960,Dragon Tamer,Blastoise,Water,Item Purchase,Alola,Poke-Dollars,265,1932.62,0,2023-10-15,2023-10-16
+TXN-2961,Veteran,Mimikyu,Ghost,Status Cure,Kanto,Gym Badge Credit,206,1583.25,0,2023-11-12,2023-11-12
+TXN-2962,Youngster,Sylveon,Fairy,Move Relearn,Kanto,Poke-Dollars,312,100.6,7,2023-09-26,2023-09-27
+TXN-2963,Poke Fan,Metagross,Steel,Move Relearn,Sinnoh,Poke-Dollars,418,2075.36,12,2023-05-07,2023-05-07
+TXN-2964,Hex Maniac,Venusaur,Grass,Move Relearn,Kalos,LP,459,631.13,12,2023-05-05,2023-05-05
+TXN-2965,Lass,Gengar,Ghost,PC Deposit,Kanto,Gym Badge Credit,19,2266.89,1,2023-02-06,2023-02-07
+TXN-2966,Lass,Charizard,Fire,TM Machine Use,Kalos,Gym Badge Credit,321,2669.74,11,2023-05-17,2023-05-18
+TXN-2967,Youngster,Charizard,Fire,Status Cure,Sinnoh,Poke-Dollars,295,1776.54,9,2023-08-09,2023-08-10
+TXN-2968,Dragon Tamer,Sylveon,Fairy,Berry Blending,Kanto,Gym Badge Credit,251,1921.15,10,2023-06-15,2023-06-16
+TXN-2969,Youngster,Corviknight,Steel,PC Deposit,Kanto,Gym Badge Credit,260,3332.6,8,2023-12-17,2023-12-18
+TXN-2970,Lass,Venusaur,Grass,Move Relearn,Sinnoh,Poke-Dollars,374,2972.73,6,2023-10-22,2023-10-23
+TXN-2971,Youngster,Venusaur,Grass,PC Deposit,Sinnoh,Poke-Dollars,14,3204.12,5,2023-02-15,2023-02-15
+TXN-2972,Youngster,Gardevoir,Psychic,Full Heal,Kalos,LP,128,2857.49,0,2023-02-27,2023-02-28
+TXN-2973,Lass,Gengar,Ghost,PC Deposit,Unova,Gym Badge Credit,298,425.77,0,2023-12-10,2023-12-10
+TXN-2974,Hex Maniac,Tyranitar,Rock,Item Purchase,Hoenn,Poke-Dollars,383,564.02,1,2023-07-31,2023-07-31
+TXN-2975,Veteran,Mimikyu,Ghost,Item Purchase,Johto,Gym Badge Credit,74,1866.85,5,2023-08-05,2023-08-06
+TXN-2976,Hex Maniac,Snorlax,Normal,PC Deposit,Alola,Gym Badge Credit,155,898.94,13,2023-07-07,2023-07-07
+TXN-2977,Veteran,Metagross,Steel,Move Relearn,Unova,Poke-Dollars,233,1694.6,5,2023-06-28,2023-06-29
+TXN-2978,Dragon Tamer,Gengar,Ghost,Full Heal,Hoenn,Gym Badge Credit,248,1410.56,1,2023-04-08,2023-04-09
+TXN-2979,Youngster,Metagross,Steel,Move Relearn,Johto,Gym Badge Credit,186,1945.48,0,2023-06-14,2023-06-14
+TXN-2980,Youngster,Venusaur,Grass,Full Heal,Kanto,LP,276,2626.72,9,2023-06-26,2023-06-26
+TXN-2981,Bug Catcher,Corviknight,Steel,TM Machine Use,Unova,Gym Badge Credit,350,2518.44,4,2023-11-01,2023-11-02
+TXN-2982,Poke Fan,Metagross,Steel,Item Purchase,Unova,LP,291,1848.26,4,2023-12-02,2023-12-03
+TXN-2983,Dragon Tamer,Greninja,Water,Full Heal,Galar,LP,72,2887.26,1,2023-01-13,2023-01-13
+TXN-2984,Rival,Charizard,Fire,Full Heal,Kalos,Poke-Dollars,226,1536.47,5,2023-06-06,2023-06-06
+TXN-2985,Rival,Snorlax,Normal,TM Machine Use,Alola,Gym Badge Credit,351,3143.66,8,2023-03-28,2023-03-28
+TXN-2986,Veteran,Garchomp,Dragon,Move Relearn,Hoenn,Gym Badge Credit,324,295.92,1,2023-06-29,2023-06-29
+TXN-2987,Hiker,Mimikyu,Ghost,Item Purchase,Kalos,LP,292,3343.58,9,2023-11-12,2023-11-13
+TXN-2988,Youngster,Mimikyu,Ghost,Full Heal,Galar,Poke-Dollars,186,2308.69,1,2023-08-15,2023-08-16
+TXN-2989,Ace Trainer,Gardevoir,Psychic,Item Purchase,Kalos,LP,470,1361.26,2,2023-11-16,2023-11-17
+TXN-2990,Youngster,Snorlax,Normal,TM Machine Use,Sinnoh,LP,426,730.18,12,2023-03-16,2023-03-17
+TXN-2991,Bug Catcher,Venusaur,Grass,Status Cure,Hoenn,LP,107,1703.18,6,2023-08-14,2023-08-14
+TXN-2992,Veteran,Snorlax,Normal,Item Purchase,Alola,Gym Badge Credit,114,721.23,5,2023-01-23,2023-01-23
+TXN-2993,Hex Maniac,Snorlax,Normal,Status Cure,Kanto,Gym Badge Credit,108,623.84,11,2023-04-30,2023-05-01
+TXN-2994,Youngster,Charizard,Fire,Berry Blending,Sinnoh,Gym Badge Credit,394,2179.86,7,2023-04-13,2023-04-14
+TXN-2995,Hex Maniac,Tyranitar,Rock,Status Cure,Sinnoh,Gym Badge Credit,414,1854.64,14,2023-12-17,2023-12-18
+TXN-2996,Lass,Greninja,Water,Berry Blending,Hoenn,Poke-Dollars,320,2361.83,7,2023-07-11,2023-07-12
+TXN-2997,Lass,Garchomp,Dragon,Status Cure,Sinnoh,LP,15,3257.14,5,2023-03-21,2023-03-22
+TXN-2998,Dragon Tamer,Venusaur,Grass,Move Relearn,Kanto,Poke-Dollars,485,1886.3,11,2023-02-13,2023-02-14
+TXN-2999,Youngster,Mimikyu,Ghost,Berry Blending,Hoenn,LP,474,2054.22,10,2023-02-27,2023-02-28
